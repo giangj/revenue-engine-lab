@@ -177,7 +177,10 @@ describe('AC2: liveAssetsScanner (fetchApifyActorStats & checkUrlHealth)', () =>
             return {
                 data: {
                     isPublic: true,
+                    notice: 'NONE',
+                    pricingInfos: [{ pricingModel: 'PAY_PER_EVENT' }],
                     stats: {
+                        totalBuilds: 3,
                         totalUsers: 420,
                         totalUsers7Days: 35,
                         totalUsers30Days: 110,
@@ -194,6 +197,9 @@ describe('AC2: liveAssetsScanner (fetchApifyActorStats & checkUrlHealth)', () =>
         expect(stats.ok).toBe(true);
         expect(stats.slug).toBe('maroon_jumpstart/apify-mcp-site-intel');
         expect(stats.isPublic).toBe(true);
+        expect(stats.pricingModel).toBe('PAY_PER_EVENT');
+        expect(stats.totalBuilds).toBe(3);
+        expect(stats.notice).toBeNull();
         expect(stats.totalUsers).toBe(420);
         expect(stats.totalUsers7Days).toBe(35);
         expect(stats.totalUsers30Days).toBe(110);
@@ -390,6 +396,61 @@ describe('AC3: upgradeProposer deterministic rules & sorting', () => {
         });
 
         expect(proposals).toEqual([]);
+    });
+
+    it('skips paused KILL arms, resolves targetRepo from owner/slug, and flags Store notices, zero builds, and non-PPE pricing', () => {
+        const proposals = generateUpgradeProposals({
+            snapshots: [
+                makeSnapshot('2026-12-26'),
+                makeSnapshot('2026-12-27'),
+                makeSnapshot('2026-12-28'),
+            ],
+            velocities: [],
+            allocations: [
+                {
+                    id: 'legacy-thin-blog-test',
+                    name: 'Paused Thin Blog',
+                    repoUrl: null,
+                    trials: 8,
+                    observedNetPerHourUsd: -3.75,
+                    ucb1Score: 2.54,
+                    action: 'KILL',
+                    recommendedHoursSharePct: 0,
+                    rationale: 'Stop-loss triggered',
+                },
+            ],
+            pausedExperimentIds: ['legacy-thin-blog-test'],
+            actorStats: [
+                {
+                    slug: 'maroon_jumpstart/apify-b2b-contact-enricher',
+                    ok: true,
+                    isPublic: true,
+                    pricingModel: 'FREE',
+                    totalBuilds: 0,
+                    totalUsers: 1,
+                    totalUsers7Days: 0,
+                    totalUsers30Days: 0,
+                    totalRuns: 1,
+                    bookmarkCount: 0,
+                    reviewRating: 0,
+                    notice: 'STORE_REVIEW_PENDING',
+                    lastRunStartedAt: null,
+                    checkedAt: '2026-12-28T02:00:00.000Z',
+                    error: null,
+                },
+            ],
+            webHealth: [],
+        });
+
+        expect(proposals.some((p) => p.category === 'STOP_LOSS')).toBe(false);
+        expect(proposals.map((p) => p.id)).toEqual([
+            'infra-actor-builds-maroon-jumpstart-apify-b2b-contact-enricher',
+            'infra-actor-notice-maroon-jumpstart-apify-b2b-contact-enricher',
+            'pricing-model-maroon-jumpstart-apify-b2b-contact-enricher',
+        ]);
+        for (const p of proposals) {
+            expect(p.targetRepo).toBe('apify-b2b-contact-enricher');
+        }
     });
 });
 

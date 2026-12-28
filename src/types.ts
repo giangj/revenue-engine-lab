@@ -211,12 +211,15 @@ export interface LiveActorStats {
     slug: string;
     ok: boolean;
     isPublic: boolean;
+    pricingModel?: string | null;
+    totalBuilds?: number;
     totalUsers: number;
     totalUsers7Days: number;
     totalUsers30Days: number;
     totalRuns: number;
     bookmarkCount: number;
     reviewRating: number;
+    notice?: string | null;
     lastRunStartedAt: string | null;
     checkedAt: string;
     error: string | null;

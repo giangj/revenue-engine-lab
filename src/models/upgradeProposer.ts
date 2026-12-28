@@ -15,6 +15,7 @@ export interface UpgradeProposerInput {
     actorStats: LiveActorStats[];
     webHealth: UrlHealthCheck[];
     activeKeywords?: string[];
+    pausedExperimentIds?: string[];
 }
 
 const PRIORITY_RANK: Record<UpgradeProposalPriority, number> = {
@@ -39,8 +40,10 @@ function inferRepoFromUrl(url: string): string {
 }
 
 function inferRepoFromSlug(slug: string): string {
-    if (slug.includes('apify-mcp-site-intel')) return 'apify-mcp-site-intel';
-    return slug;
+    const trimmed = slug.trim();
+    if (!trimmed) return 'revenue-engine-lab';
+    const repo = trimmed.includes('/') ? trimmed.split('/').pop()!.trim() : trimmed;
+    return repo || 'revenue-engine-lab';
 }
 
 /**
@@ -51,6 +54,9 @@ export function generateUpgradeProposals(input: UpgradeProposerInput): Algorithm
     const proposals: AlgorithmUpgradeProposal[] = [];
     const activeKeywordSet = new Set(
         (input.activeKeywords ?? []).map((kw) => kw.trim().toLowerCase()).filter(Boolean),
+    );
+    const pausedIdSet = new Set(
+        (input.pausedExperimentIds ?? []).map((id) => id.trim()).filter(Boolean),
     );
 
     // 1. Down web assets -> HIGH / INFRA_HEALTH
@@ -68,8 +74,9 @@ export function generateUpgradeProposals(input: UpgradeProposerInput): Algorithm
         }
     }
 
-    // 2. Unreachable or unpublished Apify Actors -> HIGH / INFRA_HEALTH
+    // 2. Unreachable, unpublished, unbuilt, or flagged Apify Actors -> HIGH / INFRA_HEALTH
     for (const actor of input.actorStats) {
+        const targetRepo = inferRepoFromSlug(actor.slug);
         if (!actor.ok || !actor.isPublic) {
             proposals.push({
                 id: `infra-actor-${slugify(actor.slug)}`,
@@ -80,14 +87,51 @@ export function generateUpgradeProposals(input: UpgradeProposerInput): Algorithm
                     : `Apify Actor is not public: ${actor.slug}`,
                 evidence: `ok=${actor.ok}, isPublic=${actor.isPublic}${actor.error ? `, error=${actor.error}` : ''}`,
                 suggestedAction: `Verify Apify Store visibility and Actor API health for ${actor.slug}.`,
-                targetRepo: inferRepoFromSlug(actor.slug),
+                targetRepo,
+            });
+            continue;
+        }
+
+        if (actor.notice && actor.notice.toUpperCase() !== 'NONE') {
+            proposals.push({
+                id: `infra-actor-notice-${slugify(actor.slug)}`,
+                priority: 'HIGH',
+                category: 'INFRA_HEALTH',
+                title: `Apify Store notice detected: ${actor.slug}`,
+                evidence: `notice=${actor.notice}`,
+                suggestedAction: `Review and resolve Apify Store notice on ${actor.slug}.`,
+                targetRepo,
+            });
+        }
+
+        if (actor.totalBuilds !== undefined && actor.totalBuilds <= 0) {
+            proposals.push({
+                id: `infra-actor-builds-${slugify(actor.slug)}`,
+                priority: 'HIGH',
+                category: 'INFRA_HEALTH',
+                title: `Apify Actor has zero builds: ${actor.slug}`,
+                evidence: `totalBuilds=${actor.totalBuilds}`,
+                suggestedAction: `Trigger and verify a passing Apify build for ${actor.slug}.`,
+                targetRepo,
+            });
+        }
+
+        if (actor.pricingModel && actor.pricingModel !== 'PAY_PER_EVENT') {
+            proposals.push({
+                id: `pricing-model-${slugify(actor.slug)}`,
+                priority: 'MEDIUM',
+                category: 'PRICING_TUNE',
+                title: `Unexpected pricing model on ${actor.slug}: ${actor.pricingModel}`,
+                evidence: `pricingModel=${actor.pricingModel}`,
+                suggestedAction: `Verify Pay-Per-Event pricing configuration for ${actor.slug}.`,
+                targetRepo,
             });
         }
     }
 
-    // 3. Portfolio stop-loss -> HIGH / STOP_LOSS
+    // 3. Portfolio stop-loss -> HIGH / STOP_LOSS (skip already-paused arms)
     for (const alloc of input.allocations) {
-        if (alloc.action === 'KILL') {
+        if (alloc.action === 'KILL' && !pausedIdSet.has(alloc.id)) {
             proposals.push({
                 id: `stop-loss-${slugify(alloc.id)}`,
                 priority: 'HIGH',

@@ -34,7 +34,15 @@ const defaultUrlFetcher: UrlHealthFetcher = async (url) => {
 interface RawApifyActorResponse {
     data?: {
         isPublic?: boolean;
+        notice?: string | null;
+        currentPricingInfo?: {
+            pricingModel?: string;
+        };
+        pricingInfos?: Array<{
+            pricingModel?: string;
+        }>;
         stats?: {
+            totalBuilds?: number;
             totalUsers?: number;
             totalUsers7Days?: number;
             totalUsers30Days?: number;
@@ -49,6 +57,23 @@ interface RawApifyActorResponse {
 function toFiniteNumber(value: unknown): number {
     const n = Number(value);
     return Number.isFinite(n) ? n : 0;
+}
+
+function extractPricingModel(data: NonNullable<RawApifyActorResponse['data']>): string | null {
+    const current = data.currentPricingInfo?.pricingModel;
+    if (typeof current === 'string' && current.trim()) {
+        return current.trim();
+    }
+    const infos = Array.isArray(data.pricingInfos) ? data.pricingInfos : [];
+    const last = infos[infos.length - 1]?.pricingModel;
+    return typeof last === 'string' && last.trim() ? last.trim() : null;
+}
+
+function normalizeNotice(value: unknown): string | null {
+    if (typeof value !== 'string') return null;
+    const trimmed = value.trim();
+    if (!trimmed || trimmed.toUpperCase() === 'NONE') return null;
+    return trimmed;
 }
 
 /**
@@ -67,12 +92,15 @@ export async function fetchApifyActorStats(
             slug: cleanSlug,
             ok: false,
             isPublic: false,
+            pricingModel: null,
+            totalBuilds: 0,
             totalUsers: 0,
             totalUsers7Days: 0,
             totalUsers30Days: 0,
             totalRuns: 0,
             bookmarkCount: 0,
             reviewRating: 0,
+            notice: null,
             lastRunStartedAt: null,
             checkedAt,
             error: 'Actor slug cannot be empty.',
@@ -93,12 +121,15 @@ export async function fetchApifyActorStats(
             slug: cleanSlug,
             ok: true,
             isPublic: Boolean(data.isPublic),
+            pricingModel: extractPricingModel(data),
+            totalBuilds: toFiniteNumber(stats.totalBuilds),
             totalUsers: toFiniteNumber(stats.totalUsers),
             totalUsers7Days: toFiniteNumber(stats.totalUsers7Days),
             totalUsers30Days: toFiniteNumber(stats.totalUsers30Days),
             totalRuns: toFiniteNumber(stats.totalRuns),
             bookmarkCount: toFiniteNumber(stats.bookmarkCount),
             reviewRating: toFiniteNumber(stats.actorReviewRating),
+            notice: normalizeNotice(data.notice),
             lastRunStartedAt: typeof stats.lastRunStartedAt === 'string' ? stats.lastRunStartedAt : null,
             checkedAt,
             error: null,
@@ -108,12 +139,15 @@ export async function fetchApifyActorStats(
             slug: cleanSlug,
             ok: false,
             isPublic: false,
+            pricingModel: null,
+            totalBuilds: 0,
             totalUsers: 0,
             totalUsers7Days: 0,
             totalUsers30Days: 0,
             totalRuns: 0,
             bookmarkCount: 0,
             reviewRating: 0,
+            notice: null,
             lastRunStartedAt: null,
             checkedAt,
             error: err instanceof Error ? err.message : String(err),

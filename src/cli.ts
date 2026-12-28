@@ -33,7 +33,12 @@ const TRACKED_APIFY_ACTORS = [
     'maroon_jumpstart/apify-ats-jobs-scraper',
     'maroon_jumpstart/apify-ssl-broken-link-auditor',
 ];
-const TRACKED_WEB_URLS = ['https://giangj.github.io/ai-stack-calc-web/'];
+const TRACKED_WEB_URLS = [
+    'https://giangj.github.io/ai-stack-calc-web/',
+    'https://giangj.github.io/ai-stack-calc-web/llms.txt',
+    'https://giangj.github.io/ai-stack-calc-web/robots.txt',
+    'https://giangj.github.io/ai-stack-calc-web/sitemap.xml',
+];
 
 const BASELINE_PPE_INPUT: PpeOptimizerInput = {
     actorName: 'apify-mcp-site-intel',
@@ -231,6 +236,7 @@ async function main() {
         const allocations = allocatePortfolioUcb1(portfolio);
         const ppeSensitivity = runPpeSensitivity(BASELINE_PPE_INPUT);
         const affiliateSensitivity = runAffiliateSensitivity(BASELINE_AFFILIATE_INPUT);
+        const pausedExperimentIds = portfolio.filter((e) => e.status === 'paused').map((e) => e.id);
         const upgradeProposals = generateUpgradeProposals({
             snapshots: history,
             velocities,
@@ -238,6 +244,7 @@ async function main() {
             actorStats,
             webHealth,
             activeKeywords: keywords,
+            pausedExperimentIds,
         });
 
         const markdown = renderDailyMarkdownReport({
@@ -295,6 +302,7 @@ async function main() {
                   Promise.all(TRACKED_WEB_URLS.map((url) => checkUrlHealth(url))),
               ]);
 
+        const pausedExperimentIds = portfolio.filter((e) => e.status === 'paused').map((e) => e.id);
         const upgradeProposals = generateUpgradeProposals({
             snapshots: history,
             velocities,
@@ -302,6 +310,7 @@ async function main() {
             actorStats,
             webHealth,
             activeKeywords: keywords,
+            pausedExperimentIds,
         });
 
         const reportsDir = resolve(rootDir, 'reports');

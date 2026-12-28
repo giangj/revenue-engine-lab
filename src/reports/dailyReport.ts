@@ -120,11 +120,11 @@ export function renderDailyMarkdownReport(params: DailyReportParams): string {
             lines.push(
                 '### Apify Actors',
                 '',
-                '| Actor | OK | Public | Users (7d / 30d / Total) | Runs | Rating | Error |',
-                '| :--- | :--- | :--- | ---: | ---: | ---: | :--- |',
+                '| Actor | OK | Public | Pricing | Builds | Users (7d / 30d / Total) | Runs | Rating | Notice | Error |',
+                '| :--- | :--- | :--- | :--- | ---: | ---: | ---: | ---: | :--- | :--- |',
                 ...actorStats.map(
                     (a) =>
-                        `| ${escapeMdCell(a.slug)} | ${a.ok ? 'YES' : 'NO'} | ${a.isPublic ? 'YES' : 'NO'} | ${a.totalUsers7Days} / ${a.totalUsers30Days} / ${a.totalUsers} | ${a.totalRuns} | ${a.reviewRating} | ${escapeMdCell(a.error ?? '-')} |`,
+                        `| ${escapeMdCell(a.slug)} | ${a.ok ? 'YES' : 'NO'} | ${a.isPublic ? 'YES' : 'NO'} | ${escapeMdCell(a.pricingModel ?? '-')} | ${escapeMdCell(a.totalBuilds ?? '-')} | ${a.totalUsers7Days} / ${a.totalUsers30Days} / ${a.totalUsers} | ${a.totalRuns} | ${a.reviewRating} | ${escapeMdCell(a.notice ?? '-')} | ${escapeMdCell(a.error ?? '-')} |`,
                 ),
                 '',
             );
