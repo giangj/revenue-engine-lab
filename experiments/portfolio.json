@@ -1,0 +1,38 @@
+[
+  {
+    "id": "apify-mcp-site-intel",
+    "name": "Apify Actor + MCP Server (AI-Readiness & B2B Signals)",
+    "category": "apify-actor",
+    "repoUrl": "https://github.com/giangj/apify-mcp-site-intel",
+    "status": "planned",
+    "trials": 0,
+    "cumulativeNetUsd": 0,
+    "cumulativeOwnerHours": 1.5,
+    "priorExpectedNetPerHourUsd": 22,
+    "notes": "v1.0 code complete; ready to link and publish on Apify Store."
+  },
+  {
+    "id": "ai-stack-calc-web",
+    "name": "Free AI Cost & Automation ROI Calculator (SaaS Affiliate)",
+    "category": "micro-tool-affiliate",
+    "repoUrl": "https://github.com/giangj/ai-stack-calc-web",
+    "status": "planned",
+    "trials": 0,
+    "cumulativeNetUsd": 0,
+    "cumulativeOwnerHours": 1.5,
+    "priorExpectedNetPerHourUsd": 18,
+    "notes": "v1.0 code complete; ready to enable GitHub Pages and swap real affiliate links."
+  },
+  {
+    "id": "legacy-thin-blog-test",
+    "name": "Baseline Control: Thin AI Review Blog (Simulated Losing Arm)",
+    "category": "content-affiliate",
+    "repoUrl": null,
+    "status": "paused",
+    "trials": 8,
+    "cumulativeNetUsd": -45,
+    "cumulativeOwnerHours": 12,
+    "priorExpectedNetPerHourUsd": 5,
+    "notes": "Control arm proving UCB1 stop-loss triggers KILL after sustained negative net profit."
+  }
+]
