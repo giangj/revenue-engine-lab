@@ -18,7 +18,9 @@
     "analyze": "tsx src/cli.ts analyze",
     "simulate": "tsx src/cli.ts simulate",
     "allocate": "tsx src/cli.ts allocate",
-    "scan:apify": "tsx src/cli.ts scan:apify"
+    "scan:apify": "tsx src/cli.ts scan:apify",
+    "sensitivity": "tsx src/cli.ts sensitivity",
+    "snapshot:daily": "tsx src/cli.ts snapshot:daily"
   },
   "license": "MIT"
 }

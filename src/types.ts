@@ -156,3 +156,53 @@ export interface ApifyGapReport {
     opportunityGapScore: number; // 0-100
     topActors: ApifyStoreActorSummary[];
 }
+
+export interface DailyMarketSnapshot {
+    date: string; // YYYY-MM-DD
+    generatedAt: string; // ISO string
+    keywords: string[];
+    reports: ApifyGapReport[];
+}
+
+export type MomentumSignal = 'ACCELERATING' | 'STABLE' | 'COOLING' | 'BASELINE_ONLY';
+
+export interface KeywordVelocity {
+    keyword: string;
+    snapshotCount: number;
+    latestDate: string;
+    previousDate: string | null;
+    daysBetween: number;
+    latestGapScore: number;
+    gapScoreDelta: number;
+    latestTopUsers: number;
+    topUsersDelta: number;
+    topUsersVelocityPerDay: number;
+    momentumSignal: MomentumSignal;
+    velocityBoost: number; // clamped [-10, 15]
+}
+
+export interface SensitivityOptions {
+    iterations?: number; // clamped [100, 20_000], default 1000
+    seed?: number; // default 20261228
+    variancePct?: number; // default 0.25
+}
+
+export interface PpeSensitivityResult {
+    iterations: number;
+    seed: number;
+    p10NetUsd: number;
+    p50NetUsd: number;
+    p90NetUsd: number;
+    meanNetUsd: number;
+    probProfitablePct: number; // 0..100
+}
+
+export interface AffiliateSensitivityResult {
+    iterations: number;
+    seed: number;
+    p10Month12MrrUsd: number;
+    p50Month12MrrUsd: number;
+    p90Month12MrrUsd: number;
+    p50CumulativeNetUsd: number;
+    probPositiveNetPct: number; // 0..100
+}

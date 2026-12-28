@@ -1,0 +1,19 @@
+{
+  "folders": [
+    {
+      "name": "revenue-engine-lab (Algo Core)",
+      "path": "."
+    },
+    {
+      "name": "apify-mcp-site-intel (Actor)",
+      "path": "../apify-mcp-site-intel"
+    },
+    {
+      "name": "ai-stack-calc-web (Micro-Tool)",
+      "path": "../ai-stack-calc-web"
+    }
+  ],
+  "settings": {
+    "typescript.tsdk": "node_modules/typescript/lib"
+  }
+}

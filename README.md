@@ -17,6 +17,15 @@ Repository chuyên biệt cho **thuật toán và mô hình tối ưu kiếm ti�
 4. **`src/models/portfolioAllocator.ts`** — Thuật toán **Multi-Armed Bandit (UCB1)** điều chỉnh theo lợi nhuận ròng/giờ công để ra quyết định `SCALE`, `ITERATE` hoặc `KILL` cho từng kênh đang thử nghiệm.
 5. **`src/scanners/apifyStoreScanner.ts`** — Bộ quét read-only dữ liệu công khai trực tiếp từ `https://api.apify.com/v2/store` để đo mật độ cạnh tranh, tổng user, tỷ lệ PPE và tính `opportunityGapScore` cho từng từ khóa ngách.
 
+## Mở rộng `v1.1` (Snapshots, Velocity, Monte Carlo & Daily Cron)
+
+- **`src/storage/snapshotStore.ts`** — Lưu và nạp snapshot hàng ngày theo chuẩn `data/snapshots/YYYY-MM-DD.json` với kiểm tra lịch UTC và chặn path traversal.
+- **`src/models/velocityTracker.ts`** — Đo tốc độ tăng trưởng user theo ngày (`topUsersVelocityPerDay`), biến động `opportunityGapScore` và tín hiệu động lượng (`ACCELERATING` / `STABLE` / `COOLING` / `BASELINE_ONLY`).
+- **`src/models/sensitivity.ts`** — Mô phỏng Monte Carlo xác định (`mulberry32`, seed cố định) xuất phân vị rủi ro `P10 / P50 / P90` cho Apify PPE và SaaS Affiliate.
+- **`src/reports/dailyReport.ts`** — Tạo báo cáo Markdown tổng hợp tại `reports/latest-daily-report.md`.
+- **`.github/workflows/daily-market-scan.yml`** — GitHub Action chạy tự động hằng ngày (`cron: '0 2 * * *'`, tức 09:00 GMT+7) và hỗ trợ `workflow_dispatch`, chạy `npm test` trước khi `npm run snapshot:daily` và chỉ commit `data/snapshots/` cùng `reports/latest-daily-report.md`.
+- **`revenue-engine.code-workspace`** — Multi-root workspace gộp `revenue-engine-lab`, `apify-mcp-site-intel` và `ai-stack-calc-web`.
+
 ## Chạy Nhanh tại Local
 
 ```powershell
@@ -30,11 +39,17 @@ npm run analyze
 # Mô phỏng tối ưu giá Apify PPE & đường cong Affiliate SaaS 12 tháng
 npm run simulate
 
+# Phân tích độ nhạy Monte Carlo P10 / P50 / P90
+npm run sensitivity
+
 # Chạy bộ phân bổ UCB1 trên danh mục thực tế (experiments/portfolio.json)
 npm run allocate
 
 # Quét trực tiếp khoảng trống ngách trên Apify Store API
 npm run scan:apify -- llms mcp sitemap "b2b directory"
+
+# Quét theo experiments/keywords.json, lưu snapshot ngày và xuất báo cáo Markdown
+npm run snapshot:daily
 ```
 
 ## Tài liệu

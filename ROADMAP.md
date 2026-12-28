@@ -8,10 +8,11 @@
 - [x] `apifyStoreScanner`: Quét live API công khai Apify Store để tìm khoảng trống ngách.
 - [x] Liên kết danh mục 2 repo sản phẩm độc lập trong `experiments/portfolio.json`.
 
-## `v1.1` — Vòng lặp Dữ liệu Thực tế & Tự động Quét Ngách
-- [ ] Thêm GitHub Action chạy `scan:apify` hàng tuần, lưu snapshot lịch sử vào `data/snapshots/` để theo dõi tốc độ tăng trưởng user của từng ngách (`velocity`).
-- [ ] Nâng cấp `opportunityScorer` dùng trực tiếp `velocity` thay vì chỉ điểm ước lượng thủ công.
-- [ ] Bổ sung **Sensitivity Analysis (Monte Carlo đơn giản)** cho `apifyPpeOptimizer` và `affiliateFunnelModel` để xuất khoảng tin cậy P10 / P50 / P90 thay vì chỉ 1 con số trung bình.
+## `v1.1` — Vòng lặp Dữ liệu Thực tế & Tự động Quét Ngách (Hoàn thành)
+- [x] Thêm GitHub Action `.github/workflows/daily-market-scan.yml` chạy `npm run snapshot:daily` hằng ngày (`cron: '0 2 * * *'`), lưu snapshot vào `data/snapshots/` và xuất báo cáo `reports/latest-daily-report.md`.
+- [x] Bổ sung `src/storage/snapshotStore.ts` và `src/models/velocityTracker.ts` để theo dõi tốc độ tăng trưởng user & động lượng ngách (`ACCELERATING` / `STABLE` / `COOLING`).
+- [x] Bổ sung **Sensitivity Analysis (Monte Carlo xác định)** trong `src/models/sensitivity.ts` cho `apifyPpeOptimizer` và `affiliateFunnelModel` để xuất khoảng tin cậy `P10 / P50 / P90`.
+- [x] Bổ sung `revenue-engine.code-workspace` cho multi-root workspace (`revenue-engine-lab`, `apify-mcp-site-intel`, `ai-stack-calc-web`).
 
 ## `v1.2` — Tích hợp Số liệu Sau Phát hành
 - [ ] Import CSV báo cáo doanh thu thực từ Apify Console / PartnerStack vào `experiments/portfolio.json` để UCB1 cập nhật lại phân bổ `SCALE / ITERATE / KILL`.
