@@ -26,7 +26,10 @@ import type {
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const rootDir = resolve(__dirname, '..');
 
-const TRACKED_APIFY_ACTORS = ['maroon_jumpstart/apify-mcp-site-intel'];
+const TRACKED_APIFY_ACTORS = [
+    'maroon_jumpstart/apify-mcp-site-intel',
+    'maroon_jumpstart/apify-b2b-contact-enricher',
+];
 const TRACKED_WEB_URLS = ['https://giangj.github.io/ai-stack-calc-web/'];
 
 const BASELINE_PPE_INPUT: PpeOptimizerInput = {

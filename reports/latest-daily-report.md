@@ -1,17 +1,19 @@
 # Daily Market & Revenue Report — 2026-12-28
 
 - **Snapshot Date**: `2026-12-28`
-- **Generated At**: `2026-12-28T12:20:25.716Z`
-- **Tracked Keywords**: llms, mcp, sitemap, tech stack, b2b leads, ai agent
+- **Generated At**: `2026-12-28T12:55:53.541Z`
+- **Tracked Keywords**: llms, mcp, sitemap, tech stack, b2b leads, ai agent, contact scraper, company enrichment
 
 ## 1. Apify Store Gap & Keyword Velocity
 
 | Keyword | Gap Score | Gap Delta | Top Users | Velocity | Momentum | Boost |
 | :--- | ---: | ---: | ---: | ---: | :--- | ---: |
+| contact scraper | 73.1 | +0 | 97308 | 0/day | BASELINE_ONLY | 0 |
 | ai agent | 73 | +0 | 251743 | 0/day | BASELINE_ONLY | 0 |
 | llms | 72.7 | +0 | 251743 | 0/day | BASELINE_ONLY | 0 |
 | b2b leads | 68.1 | +0 | 26357 | 0/day | BASELINE_ONLY | 0 |
-| tech stack | 56.2 | +0 | 1517 | 0/day | BASELINE_ONLY | 0 |
+| company enrichment | 64.4 | +0 | 10541 | 0/day | BASELINE_ONLY | 0 |
+| tech stack | 56.4 | +0 | 1517 | 0/day | BASELINE_ONLY | 0 |
 | mcp | 53.5 | +0 | 796 | 0/day | BASELINE_ONLY | 0 |
 | sitemap | 53.2 | +0 | 678 | 0/day | BASELINE_ONLY | 0 |
 
@@ -46,8 +48,9 @@
 
 | ID | Action | Trials | Net/Hr | UCB1 | Share | Rationale |
 | :--- | :--- | ---: | ---: | ---: | ---: | :--- |
-| apify-mcp-site-intel | ITERATE | 0 | $22/hr | 40 | 52.63% | Unmeasured channel — run small validation batch using prior ($22/hr). |
-| ai-stack-calc-web | ITERATE | 0 | $18/hr | 36 | 47.37% | Unmeasured channel — run small validation batch using prior ($18/hr). |
+| apify-b2b-contact-enricher | ITERATE | 0 | $26/hr | 44 | 36.67% | Unmeasured channel — run small validation batch using prior ($26/hr). |
+| apify-mcp-site-intel | ITERATE | 0 | $22/hr | 40 | 33.33% | Unmeasured channel — run small validation batch using prior ($22/hr). |
+| ai-stack-calc-web | ITERATE | 0 | $18/hr | 36 | 30% | Unmeasured channel — run small validation batch using prior ($18/hr). |
 | legacy-thin-blog-test | KILL | 8 | $-3.75/hr | 2.54 | 0% | Stop-loss triggered: 8 cycles completed with non-positive net profit ($-45). |
 
 ## 5. Live Assets & Product Telemetry
@@ -57,12 +60,13 @@
 | Actor | OK | Public | Users (7d / 30d / Total) | Runs | Rating | Error |
 | :--- | :--- | :--- | ---: | ---: | ---: | :--- |
 | maroon_jumpstart/apify-mcp-site-intel | YES | YES | 0 / 0 / 1 | 1 | 0 | - |
+| maroon_jumpstart/apify-b2b-contact-enricher | YES | YES | 0 / 0 / 1 | 1 | 0 | - |
 
 ### Web Products
 
 | URL | OK | Status | Latency (ms) | Error |
 | :--- | :--- | ---: | ---: | :--- |
-| https://giangj.github.io/ai-stack-calc-web/ | YES | 200 | 177 | - |
+| https://giangj.github.io/ai-stack-calc-web/ | YES | 200 | 451 | - |
 
 ## 6. Automated Algorithm Upgrade Proposals
 

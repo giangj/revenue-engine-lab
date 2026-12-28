@@ -1,18 +1,20 @@
 {
   "date": "2026-12-28",
-  "generatedAt": "2026-12-28T12:20:25.716Z",
+  "generatedAt": "2026-12-28T12:55:53.541Z",
   "keywords": [
     "llms",
     "mcp",
     "sitemap",
     "tech stack",
     "b2b leads",
-    "ai agent"
+    "ai agent",
+    "contact scraper",
+    "company enrichment"
   ],
   "reports": [
     {
       "keyword": "llms",
-      "scannedAt": "2026-12-28T12:20:18.391Z",
+      "scannedAt": "2026-12-28T12:55:42.948Z",
       "totalActors": 100,
       "sampledActors": 100,
       "topActorUsers": 251743,
@@ -64,7 +66,7 @@
     },
     {
       "keyword": "mcp",
-      "scannedAt": "2026-12-28T12:20:20.741Z",
+      "scannedAt": "2026-12-28T12:55:43.483Z",
       "totalActors": 100,
       "sampledActors": 100,
       "topActorUsers": 796,
@@ -116,7 +118,7 @@
     },
     {
       "keyword": "sitemap",
-      "scannedAt": "2026-12-28T12:20:22.681Z",
+      "scannedAt": "2026-12-28T12:55:46.096Z",
       "totalActors": 100,
       "sampledActors": 100,
       "topActorUsers": 678,
@@ -168,14 +170,22 @@
     },
     {
       "keyword": "tech stack",
-      "scannedAt": "2026-12-28T12:20:23.533Z",
+      "scannedAt": "2026-12-28T12:55:47.882Z",
       "totalActors": 100,
       "sampledActors": 100,
       "topActorUsers": 1517,
-      "medianUsers": 36,
-      "ppeSharePct": 95,
-      "opportunityGapScore": 56.2,
+      "medianUsers": 55,
+      "ppeSharePct": 96,
+      "opportunityGapScore": 56.4,
       "topActors": [
+        {
+          "id": "BBX2Pjax6ghxvPBqV",
+          "username": "trakk",
+          "name": "similarweb-scraper",
+          "title": "Similarweb Scraper ($0.80/1K) · Website & AI Traffic",
+          "totalUsers": 1154,
+          "pricingModel": "PAY_PER_EVENT"
+        },
         {
           "id": "8MRM7VypsdT5ujejY",
           "username": "magicfingers",
@@ -207,20 +217,12 @@
           "title": "BuiltWith Alternative — Tech Stack, Emails & Phones API",
           "totalUsers": 115,
           "pricingModel": "PAY_PER_EVENT"
-        },
-        {
-          "id": "iJgLjMJT0V6erxlbj",
-          "username": "motivational_nickel",
-          "name": "website-technology-detector",
-          "title": "Website Technology Detector – CMS & Tech Stack",
-          "totalUsers": 220,
-          "pricingModel": "PAY_PER_EVENT"
         }
       ]
     },
     {
       "keyword": "b2b leads",
-      "scannedAt": "2026-12-28T12:20:24.167Z",
+      "scannedAt": "2026-12-28T12:55:49.703Z",
       "totalActors": 100,
       "sampledActors": 100,
       "topActorUsers": 26357,
@@ -272,7 +274,7 @@
     },
     {
       "keyword": "ai agent",
-      "scannedAt": "2026-12-28T12:20:25.448Z",
+      "scannedAt": "2026-12-28T12:55:51.246Z",
       "totalActors": 100,
       "sampledActors": 100,
       "topActorUsers": 251743,
@@ -318,6 +320,110 @@
           "name": "foundit-jobs-scraper",
           "title": "Foundit Monster India Jobs | 20 Fields, Monitor Mode",
           "totalUsers": 1164,
+          "pricingModel": "PAY_PER_EVENT"
+        }
+      ]
+    },
+    {
+      "keyword": "contact scraper",
+      "scannedAt": "2026-12-28T12:55:52.534Z",
+      "totalActors": 100,
+      "sampledActors": 100,
+      "topActorUsers": 97308,
+      "medianUsers": 71,
+      "ppeSharePct": 99,
+      "opportunityGapScore": 73.1,
+      "topActors": [
+        {
+          "id": "zlwDmlOpbBnMkEbwR",
+          "username": "automation-lab",
+          "name": "website-contact-finder",
+          "title": "Website Contact Finder: Email Extractor & Contact Details",
+          "totalUsers": 1957,
+          "pricingModel": "PAY_PER_EVENT"
+        },
+        {
+          "id": "QnWnq6V7jPAkZqHR9",
+          "username": "solidscrape",
+          "name": "contact-details-scraper",
+          "title": "Contact Details Scraper - Email Extractor, Phones & Socials",
+          "totalUsers": 276,
+          "pricingModel": "PAY_PER_EVENT"
+        },
+        {
+          "id": "8CUaIL6Ck8d7gDbck",
+          "username": "betterdevsscrape",
+          "name": "contact-details-extractor",
+          "title": "Website Contact Extractor",
+          "totalUsers": 850,
+          "pricingModel": "PAY_PER_EVENT"
+        },
+        {
+          "id": "fs0NhwYl6KagsIiDD",
+          "username": "haketa",
+          "name": "youtube-contact-scraper",
+          "title": "YouTube Channel Contact Scraper — Email, Website & Socials",
+          "totalUsers": 757,
+          "pricingModel": "PAY_PER_EVENT"
+        },
+        {
+          "id": "imgrIT3U6YRJpLM6W",
+          "username": "aitorsm",
+          "name": "email-extractor",
+          "title": "Email Extractor: Website Email, Phone & Contact Details Scraper",
+          "totalUsers": 349,
+          "pricingModel": "PAY_PER_EVENT"
+        }
+      ]
+    },
+    {
+      "keyword": "company enrichment",
+      "scannedAt": "2026-12-28T12:55:53.087Z",
+      "totalActors": 100,
+      "sampledActors": 100,
+      "topActorUsers": 10541,
+      "medianUsers": 7,
+      "ppeSharePct": 99,
+      "opportunityGapScore": 64.4,
+      "topActors": [
+        {
+          "id": "B9o2Xps4FDUNlfGbe",
+          "username": "vhsgreed",
+          "name": "allabolag-fresh-details",
+          "title": "Allabolag.se Company Data Scraper",
+          "totalUsers": 410,
+          "pricingModel": "PAY_PER_EVENT"
+        },
+        {
+          "id": "JJV4kSX9kUgVTbMgD",
+          "username": "b2bsearch",
+          "name": "domain-to-company",
+          "title": "Company Enrichment by Domain — LinkedIn Company, Size & Funding",
+          "totalUsers": 159,
+          "pricingModel": "PAY_PER_EVENT"
+        },
+        {
+          "id": "QMEJxddiT1egHN3lr",
+          "username": "foxlabs",
+          "name": "company-enrichment",
+          "title": "Company Data Enrichment — Firmographics, Revenue & HQ",
+          "totalUsers": 471,
+          "pricingModel": "PAY_PER_EVENT"
+        },
+        {
+          "id": "u4XY17ykVgWgt2Wv2",
+          "username": "johnvc",
+          "name": "crunchbase-company-api",
+          "title": "Crunchbase Company API | Funding, Investors & Firmographics",
+          "totalUsers": 330,
+          "pricingModel": "PAY_PER_EVENT"
+        },
+        {
+          "id": "A2kXKBteDaITbXxSE",
+          "username": "memo23",
+          "name": "crunchbase-scraper",
+          "title": "Crunchbase Scraper — Companies, Funding Rounds & Investors",
+          "totalUsers": 886,
           "pricingModel": "PAY_PER_EVENT"
         }
       ]

@@ -5,8 +5,12 @@
       "path": "."
     },
     {
-      "name": "apify-mcp-site-intel (Actor)",
+      "name": "apify-mcp-site-intel (Actor #1)",
       "path": "../apify-mcp-site-intel"
+    },
+    {
+      "name": "apify-b2b-contact-enricher (Actor #2)",
+      "path": "../apify-b2b-contact-enricher"
     },
     {
       "name": "ai-stack-calc-web (Micro-Tool)",

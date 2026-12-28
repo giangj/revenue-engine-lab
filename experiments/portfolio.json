@@ -12,6 +12,18 @@
     "notes": "LIVE on Apify Store: https://apify.com/maroon_jumpstart/apify-mcp-site-intel (PPE active, Standby Server enabled, Store checks running up to 3 days, VPBank payout saved)."
   },
   {
+    "id": "apify-b2b-contact-enricher",
+    "name": "Apify Actor + MCP Server (B2B Contact Scraper & MX/SPF/DMARC Enricher)",
+    "category": "apify-actor",
+    "repoUrl": "https://github.com/giangj/apify-b2b-contact-enricher",
+    "status": "active",
+    "trials": 0,
+    "cumulativeNetUsd": 0,
+    "cumulativeOwnerHours": 0.5,
+    "priorExpectedNetPerHourUsd": 26,
+    "notes": "Actor #2 targeting verified top paid niches (contact scraper MedTop10=1,376 users, company enrichment MedTop10=410 users): https://apify.com/maroon_jumpstart/apify-b2b-contact-enricher?fpr=x69q1l"
+  },
+  {
     "id": "ai-stack-calc-web",
     "name": "Free AI Cost & Automation ROI Calculator (SaaS Affiliate)",
     "category": "micro-tool-affiliate",
