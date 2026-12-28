@@ -4,24 +4,24 @@
     "name": "Apify Actor + MCP Server (AI-Readiness & B2B Signals)",
     "category": "apify-actor",
     "repoUrl": "https://github.com/giangj/apify-mcp-site-intel",
-    "status": "planned",
+    "status": "active",
     "trials": 0,
     "cumulativeNetUsd": 0,
     "cumulativeOwnerHours": 1.5,
     "priorExpectedNetPerHourUsd": 22,
-    "notes": "v1.0 code complete; ready to link and publish on Apify Store."
+    "notes": "LIVE on Apify Store: https://apify.com/maroon_jumpstart/apify-mcp-site-intel (PPE active, Standby Server enabled, Store checks running up to 3 days, VPBank payout saved)."
   },
   {
     "id": "ai-stack-calc-web",
     "name": "Free AI Cost & Automation ROI Calculator (SaaS Affiliate)",
     "category": "micro-tool-affiliate",
     "repoUrl": "https://github.com/giangj/ai-stack-calc-web",
-    "status": "planned",
+    "status": "active",
     "trials": 0,
     "cumulativeNetUsd": 0,
     "cumulativeOwnerHours": 1.5,
     "priorExpectedNetPerHourUsd": 18,
-    "notes": "v1.0 code complete; ready to enable GitHub Pages and swap real affiliate links."
+    "notes": "LIVE on GitHub Pages: https://giangj.github.io/ai-stack-calc-web/ (links directly to live Apify Actor; PartnerStack affiliate links optional next step)."
   },
   {
     "id": "legacy-thin-blog-test",
