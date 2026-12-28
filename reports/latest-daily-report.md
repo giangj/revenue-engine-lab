@@ -1,7 +1,7 @@
 # Daily Market & Revenue Report — 2026-12-28
 
 - **Snapshot Date**: `2026-12-28`
-- **Generated At**: `2026-12-28T11:27:39.370Z`
+- **Generated At**: `2026-12-28T12:20:25.716Z`
 - **Tracked Keywords**: llms, mcp, sitemap, tech stack, b2b leads, ai agent
 
 ## 1. Apify Store Gap & Keyword Velocity
@@ -49,3 +49,24 @@
 | apify-mcp-site-intel | ITERATE | 0 | $22/hr | 40 | 52.63% | Unmeasured channel — run small validation batch using prior ($22/hr). |
 | ai-stack-calc-web | ITERATE | 0 | $18/hr | 36 | 47.37% | Unmeasured channel — run small validation batch using prior ($18/hr). |
 | legacy-thin-blog-test | KILL | 8 | $-3.75/hr | 2.54 | 0% | Stop-loss triggered: 8 cycles completed with non-positive net profit ($-45). |
+
+## 5. Live Assets & Product Telemetry
+
+### Apify Actors
+
+| Actor | OK | Public | Users (7d / 30d / Total) | Runs | Rating | Error |
+| :--- | :--- | :--- | ---: | ---: | ---: | :--- |
+| maroon_jumpstart/apify-mcp-site-intel | YES | YES | 0 / 0 / 1 | 1 | 0 | - |
+
+### Web Products
+
+| URL | OK | Status | Latency (ms) | Error |
+| :--- | :--- | ---: | ---: | :--- |
+| https://giangj.github.io/ai-stack-calc-web/ | YES | 200 | 177 | - |
+
+## 6. Automated Algorithm Upgrade Proposals
+
+| Priority | Category | ID | Title | Evidence | Action | Target Repo |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| HIGH | STOP_LOSS | stop-loss-legacy-thin-blog-test | Stop-loss triggered (KILL): Baseline Control: Thin AI Review Blog (Simulated Losing Arm) | trials=8, netPerHour=$-3.75/hr, ucb1=2.54 | Pause or retire 'legacy-thin-blog-test' and reallocate owner hours to SCALE/ITERATE arms. | revenue-engine-lab |
+| LOW | DATA_PIPELINE | data-pipeline-min-snapshots | Collect at least 3 daily snapshots before tuning weights | snapshotCount=1 (&lt; 3) | Keep daily-market-scan running until &gt;= 3 snapshots accumulate before tuning scoring weights. | revenue-engine-lab |

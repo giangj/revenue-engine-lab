@@ -6,20 +6,28 @@ import { optimizeApifyPpePricing } from './models/apifyPpeOptimizer.js';
 import { rankOpportunities } from './models/opportunityScorer.js';
 import { allocatePortfolioUcb1 } from './models/portfolioAllocator.js';
 import { runAffiliateSensitivity, runPpeSensitivity } from './models/sensitivity.js';
+import { generateUpgradeProposals } from './models/upgradeProposer.js';
 import { computeKeywordVelocities } from './models/velocityTracker.js';
+import { applyRevenueToPortfolio, parseRevenueCsv } from './importers/revenueCsvImporter.js';
 import { renderDailyMarkdownReport } from './reports/dailyReport.js';
 import { scanApifyStoreKeyword } from './scanners/apifyStoreScanner.js';
+import { checkUrlHealth, fetchApifyActorStats } from './scanners/liveAssetsScanner.js';
 import { loadSnapshots, saveDailySnapshot } from './storage/snapshotStore.js';
 import type {
     AffiliateFunnelInput,
+    ApifyGapReport,
     DailyMarketSnapshot,
     OpportunityHypothesis,
     PortfolioExperiment,
     PpeOptimizerInput,
+    RevenueCsvSource,
 } from './types.js';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const rootDir = resolve(__dirname, '..');
+
+const TRACKED_APIFY_ACTORS = ['maroon_jumpstart/apify-mcp-site-intel'];
+const TRACKED_WEB_URLS = ['https://giangj.github.io/ai-stack-calc-web/'];
 
 const BASELINE_PPE_INPUT: PpeOptimizerInput = {
     actorName: 'apify-mcp-site-intel',
@@ -184,10 +192,21 @@ async function main() {
         const hypotheses = loadJson<OpportunityHypothesis[]>('experiments/hypotheses.json');
         const portfolio = loadJson<PortfolioExperiment[]>('experiments/portfolio.json');
 
-        const reports = [];
+        const reports: ApifyGapReport[] = [];
         for (const kw of keywords) {
-            reports.push(await scanApifyStoreKeyword(kw, 100));
+            try {
+                reports.push(await scanApifyStoreKeyword(kw, 100));
+            } catch (err) {
+                console.warn(
+                    `Warning: failed to scan keyword "${kw}" after retries: ${err instanceof Error ? err.message : String(err)}`,
+                );
+            }
         }
+
+        const [actorStats, webHealth] = await Promise.all([
+            Promise.all(TRACKED_APIFY_ACTORS.map((slug) => fetchApifyActorStats(slug))),
+            Promise.all(TRACKED_WEB_URLS.map((url) => checkUrlHealth(url))),
+        ]);
 
         const now = new Date();
         const date = now.toISOString().slice(0, 10);
@@ -206,6 +225,14 @@ async function main() {
         const allocations = allocatePortfolioUcb1(portfolio);
         const ppeSensitivity = runPpeSensitivity(BASELINE_PPE_INPUT);
         const affiliateSensitivity = runAffiliateSensitivity(BASELINE_AFFILIATE_INPUT);
+        const upgradeProposals = generateUpgradeProposals({
+            snapshots: history,
+            velocities,
+            allocations,
+            actorStats,
+            webHealth,
+            activeKeywords: keywords,
+        });
 
         const markdown = renderDailyMarkdownReport({
             snapshot,
@@ -214,6 +241,9 @@ async function main() {
             ppeSensitivity,
             affiliateSensitivity,
             allocations,
+            actorStats,
+            webHealth,
+            upgradeProposals,
         });
 
         const reportsDir = resolve(rootDir, 'reports');
@@ -221,13 +251,135 @@ async function main() {
         const reportPath = resolve(reportsDir, 'latest-daily-report.md');
         writeFileSync(reportPath, markdown, 'utf8');
 
+        const proposalsPath = resolve(reportsDir, 'upgrade-proposals.json');
+        writeFileSync(
+            proposalsPath,
+            `${JSON.stringify(
+                {
+                    generatedAt: now.toISOString(),
+                    snapshotCount: history.length,
+                    highPriorityCount: upgradeProposals.filter((p) => p.priority === 'HIGH').length,
+                    proposals: upgradeProposals,
+                },
+                null,
+                2,
+            )}\n`,
+            'utf8',
+        );
+
         console.log(`Saved daily snapshot: ${snapshotPath}`);
         console.log(`Saved daily report:   ${reportPath}`);
+        console.log(`Saved proposals:      ${proposalsPath}`);
+        return;
+    }
+
+    if (command === 'propose:upgrades') {
+        const offline = args.includes('--offline');
+        const keywords = loadJson<string[]>('experiments/keywords.json');
+        const portfolio = loadJson<PortfolioExperiment[]>('experiments/portfolio.json');
+        const snapshotsDir = resolve(rootDir, 'data', 'snapshots');
+        const history = loadSnapshots(snapshotsDir);
+        const velocities = computeKeywordVelocities(history);
+        const allocations = allocatePortfolioUcb1(portfolio);
+
+        const [actorStats, webHealth] = offline
+            ? [[], []]
+            : await Promise.all([
+                  Promise.all(TRACKED_APIFY_ACTORS.map((slug) => fetchApifyActorStats(slug))),
+                  Promise.all(TRACKED_WEB_URLS.map((url) => checkUrlHealth(url))),
+              ]);
+
+        const upgradeProposals = generateUpgradeProposals({
+            snapshots: history,
+            velocities,
+            allocations,
+            actorStats,
+            webHealth,
+            activeKeywords: keywords,
+        });
+
+        const reportsDir = resolve(rootDir, 'reports');
+        mkdirSync(reportsDir, { recursive: true });
+        const proposalsPath = resolve(reportsDir, 'upgrade-proposals.json');
+        const highPriorityCount = upgradeProposals.filter((p) => p.priority === 'HIGH').length;
+        writeFileSync(
+            proposalsPath,
+            `${JSON.stringify(
+                {
+                    generatedAt: new Date().toISOString(),
+                    snapshotCount: history.length,
+                    highPriorityCount,
+                    proposals: upgradeProposals,
+                },
+                null,
+                2,
+            )}\n`,
+            'utf8',
+        );
+
+        console.log(`\n=== AUTOMATED UPGRADE PROPOSALS (${upgradeProposals.length} total, ${highPriorityCount} HIGH) ===\n`);
+        console.table(
+            upgradeProposals.map((p) => ({
+                priority: p.priority,
+                category: p.category,
+                id: p.id,
+                targetRepo: p.targetRepo,
+            })),
+        );
+        console.log(`Saved proposals: ${proposalsPath}`);
+        return;
+    }
+
+    if (command === 'import:revenue') {
+        const apply = args.includes('--apply');
+        const positional = args.filter((a) => a !== '--apply');
+        const [csvPathArg, sourceArg, experimentId, hoursArg = '0'] = positional;
+
+        if (!csvPathArg || !sourceArg || !experimentId) {
+            console.error(
+                'Usage: npm run import:revenue -- <csvPath> <apify|partnerstack> <experimentId> [ownerHoursDelta] [--apply]',
+            );
+            process.exit(1);
+        }
+        if (sourceArg !== 'apify' && sourceArg !== 'partnerstack') {
+            console.error(`Invalid source "${sourceArg}". Expected "apify" or "partnerstack".`);
+            process.exit(1);
+        }
+
+        const ownerHoursDelta = Number(hoursArg);
+        if (!Number.isFinite(ownerHoursDelta) || ownerHoursDelta < 0) {
+            console.error(`Invalid ownerHoursDelta "${hoursArg}". Expected a finite number >= 0.`);
+            process.exit(1);
+        }
+
+        const csvText = readFileSync(resolve(process.cwd(), csvPathArg), 'utf8');
+        const parsed = parseRevenueCsv(csvText, sourceArg as RevenueCsvSource);
+        console.log('\n=== REVENUE CSV SUMMARY ===\n');
+        console.log(parsed);
+
+        const portfolioPath = resolve(rootDir, 'experiments', 'portfolio.json');
+        const portfolio = JSON.parse(readFileSync(portfolioPath, 'utf8')) as PortfolioExperiment[];
+        const updated = applyRevenueToPortfolio(
+            portfolio,
+            experimentId,
+            parsed.totalNetUsd,
+            ownerHoursDelta,
+        );
+
+        const target = updated.find((e) => e.id === experimentId);
+        console.log(`Updated experiment preview: ${JSON.stringify(target)}`);
+
+        if (apply) {
+            writeFileSync(portfolioPath, `${JSON.stringify(updated, null, 2)}\n`, 'utf8');
+            console.log(`Applied revenue update to ${portfolioPath}`);
+        } else {
+            console.log('Dry run only. Pass --apply to write changes to experiments/portfolio.json.');
+        }
         return;
     }
 
     console.error(
-        `Unknown command: ${command}. Use: analyze | simulate | allocate | scan:apify | sensitivity | snapshot:daily`,
+        `Unknown command: ${command}. Use: analyze | simulate | allocate | scan:apify | sensitivity | snapshot:daily | propose:upgrades | import:revenue`,
     );
     process.exit(1);
 }

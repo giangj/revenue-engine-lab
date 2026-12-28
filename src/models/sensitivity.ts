@@ -27,10 +27,23 @@ function normalizeOptions(options?: SensitivityOptions): {
     seed: number;
     variancePct: number;
 } {
+    const rawIterations =
+        typeof options?.iterations === 'number' && Number.isFinite(options.iterations)
+            ? options.iterations
+            : DEFAULT_ITERATIONS;
+    const rawSeed =
+        typeof options?.seed === 'number' && Number.isFinite(options.seed)
+            ? options.seed
+            : DEFAULT_SEED;
+    const rawVariancePct =
+        typeof options?.variancePct === 'number' && Number.isFinite(options.variancePct)
+            ? options.variancePct
+            : DEFAULT_VARIANCE_PCT;
+
     return {
-        iterations: clamp(Math.round(options?.iterations ?? DEFAULT_ITERATIONS), MIN_ITERATIONS, MAX_ITERATIONS),
-        seed: Math.trunc(options?.seed ?? DEFAULT_SEED),
-        variancePct: clamp(options?.variancePct ?? DEFAULT_VARIANCE_PCT, 0, 0.95),
+        iterations: clamp(Math.round(rawIterations), MIN_ITERATIONS, MAX_ITERATIONS),
+        seed: Math.trunc(rawSeed),
+        variancePct: clamp(rawVariancePct, 0, 0.95),
     };
 }
 

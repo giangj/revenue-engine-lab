@@ -1,0 +1,101 @@
+name: Weekly Upgrade Issue
+
+on:
+  schedule:
+    - cron: '30 2 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  propose-upgrades:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Install dependencies
+        run: |
+          if [ -f package-lock.json ]; then npm ci; else npm install; fi
+
+      - name: Build
+        run: npm run build
+
+      - name: Test
+        run: npm test
+
+      - name: Generate upgrade proposals
+        run: npm run propose:upgrades
+
+      - name: Create or update GitHub Issue for HIGH priority proposals
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          node --input-type=module <<'EOF'
+          import { readFileSync, writeFileSync } from 'node:fs';
+          import { execFileSync } from 'node:child_process';
+
+          const data = JSON.parse(readFileSync('reports/upgrade-proposals.json', 'utf8'));
+          const proposals = Array.isArray(data.proposals) ? data.proposals : [];
+          const high = proposals.filter((p) => p.priority === 'HIGH');
+
+          if (high.length === 0) {
+            console.log('No HIGH priority upgrade proposals found. Skipping issue creation.');
+            process.exit(0);
+          }
+
+          const label = 'auto-upgrade-proposal';
+          const repo = process.env.REPO;
+          const title = `[auto-upgrade-proposal] ${high.length} HIGH priority action(s)`;
+
+          const lines = [
+            `Generated at: \`${data.generatedAt ?? new Date().toISOString()}\``,
+            `Snapshots analyzed: \`${data.snapshotCount ?? 0}\``,
+            '',
+            '| Priority | Category | ID | Title | Evidence | Suggested Action | Target Repo |',
+            '| :--- | :--- | :--- | :--- | :--- | :--- | :--- |',
+            ...proposals.map((p) => {
+              const esc = (v) =>
+                String(v ?? '')
+                  .replace(/\r?\n/g, ' ')
+                  .replace(/\|/g, '\\|')
+                  .replace(/</g, '&lt;')
+                  .replace(/>/g, '&gt;');
+              return `| ${esc(p.priority)} | ${esc(p.category)} | ${esc(p.id)} | ${esc(p.title)} | ${esc(p.evidence)} | ${esc(p.suggestedAction)} | ${esc(p.targetRepo)} |`;
+            }),
+            '',
+          ];
+
+          const bodyPath = 'reports/upgrade-issue-body.md';
+          writeFileSync(bodyPath, lines.join('\n'), 'utf8');
+
+          try {
+            execFileSync('gh', ['label', 'create', label, '--repo', repo, '--color', 'd93f0b', '--description', 'Automated algorithm upgrade proposals', '--force'], { stdio: 'inherit' });
+          } catch (err) {
+            console.warn('Warning: could not ensure label exists:', err.message);
+          }
+
+          const existingRaw = execFileSync(
+            'gh',
+            ['issue', 'list', '--repo', repo, '--label', label, '--state', 'open', '--json', 'number', '--limit', '1'],
+            { encoding: 'utf8' },
+          );
+          const existing = JSON.parse(existingRaw);
+
+          if (existing.length > 0) {
+            const issueNumber = String(existing[0].number);
+            execFileSync('gh', ['issue', 'edit', issueNumber, '--repo', repo, '--title', title, '--body-file', bodyPath], { stdio: 'inherit' });
+            console.log(`Updated open issue #${issueNumber}`);
+          } else {
+            execFileSync('gh', ['issue', 'create', '--repo', repo, '--title', title, '--label', label, '--body-file', bodyPath], { stdio: 'inherit' });
+            console.log('Created new auto-upgrade-proposal issue.');
+          }
+          EOF

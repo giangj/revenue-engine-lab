@@ -2,12 +2,24 @@ import type { ApifyGapReport, ApifyStoreActorSummary } from '../types.js';
 
 export type JsonFetcher = (url: string) => Promise<unknown>;
 
+const DEFAULT_TIMEOUT_MS = 20_000;
+const DEFAULT_MAX_RETRIES = 2;
+const DEFAULT_RETRY_DELAY_MS = 500;
+
+export interface ScanKeywordOptions {
+    maxRetries?: number;
+    retryDelayMs?: number;
+    sleep?: (ms: number) => Promise<void>;
+}
+
+const defaultSleep = (ms: number): Promise<void> => new Promise((resolve) => setTimeout(resolve, ms));
+
 const defaultJsonFetcher: JsonFetcher = async (url) => {
     const res = await fetch(url, {
         method: 'GET',
-        signal: AbortSignal.timeout(10_000),
+        signal: AbortSignal.timeout(DEFAULT_TIMEOUT_MS),
         headers: {
-            'User-Agent': 'revenue-engine-lab/1.0 (+https://github.com/giangj/revenue-engine-lab)',
+            'User-Agent': 'revenue-engine-lab/1.2 (+https://github.com/giangj/revenue-engine-lab)',
             Accept: 'application/json',
         },
     });
@@ -66,15 +78,40 @@ export async function scanApifyStoreKeyword(
     keyword: string,
     limit = 20,
     fetcher: JsonFetcher = defaultJsonFetcher,
+    options: ScanKeywordOptions = {},
 ): Promise<ApifyGapReport> {
     const cleanKeyword = keyword.trim();
     if (!cleanKeyword) {
         throw new Error('Keyword cannot be empty.');
     }
+
+    const maxRetries =
+        typeof options.maxRetries === 'number' && Number.isFinite(options.maxRetries)
+            ? Math.max(0, Math.trunc(options.maxRetries))
+            : DEFAULT_MAX_RETRIES;
+    const retryDelayMs =
+        typeof options.retryDelayMs === 'number' && Number.isFinite(options.retryDelayMs)
+            ? Math.max(0, options.retryDelayMs)
+            : DEFAULT_RETRY_DELAY_MS;
+    const sleep = options.sleep ?? defaultSleep;
+
     const url = `https://api.apify.com/v2/store?limit=${encodeURIComponent(String(limit))}&search=${encodeURIComponent(cleanKeyword)}`;
-    const payload = (await fetcher(url)) as RawApifyResponse;
-    const items = payload.data?.items ?? [];
-    const totalActors = payload.data?.total ?? items.length;
+
+    let payload: RawApifyResponse | undefined;
+    for (let attempt = 1; attempt <= 1 + maxRetries; attempt++) {
+        try {
+            payload = (await fetcher(url)) as RawApifyResponse;
+            break;
+        } catch (err) {
+            if (attempt > maxRetries) {
+                throw err;
+            }
+            await sleep(retryDelayMs * attempt);
+        }
+    }
+
+    const items = payload?.data?.items ?? [];
+    const totalActors = payload?.data?.total ?? items.length;
 
     const summaries: ApifyStoreActorSummary[] = items.map((item) => ({
         id: item.id ?? '',

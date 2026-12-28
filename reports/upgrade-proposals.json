@@ -1,0 +1,25 @@
+{
+  "generatedAt": "2026-12-28T12:20:25.716Z",
+  "snapshotCount": 1,
+  "highPriorityCount": 1,
+  "proposals": [
+    {
+      "id": "stop-loss-legacy-thin-blog-test",
+      "priority": "HIGH",
+      "category": "STOP_LOSS",
+      "title": "Stop-loss triggered (KILL): Baseline Control: Thin AI Review Blog (Simulated Losing Arm)",
+      "evidence": "trials=8, netPerHour=$-3.75/hr, ucb1=2.54",
+      "suggestedAction": "Pause or retire 'legacy-thin-blog-test' and reallocate owner hours to SCALE/ITERATE arms.",
+      "targetRepo": "revenue-engine-lab"
+    },
+    {
+      "id": "data-pipeline-min-snapshots",
+      "priority": "LOW",
+      "category": "DATA_PIPELINE",
+      "title": "Collect at least 3 daily snapshots before tuning weights",
+      "evidence": "snapshotCount=1 (< 3)",
+      "suggestedAction": "Keep daily-market-scan running until >= 3 snapshots accumulate before tuning scoring weights.",
+      "targetRepo": "revenue-engine-lab"
+    }
+  ]
+}

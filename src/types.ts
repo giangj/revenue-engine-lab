@@ -206,3 +206,58 @@ export interface AffiliateSensitivityResult {
     p50CumulativeNetUsd: number;
     probPositiveNetPct: number; // 0..100
 }
+
+export interface LiveActorStats {
+    slug: string;
+    ok: boolean;
+    isPublic: boolean;
+    totalUsers: number;
+    totalUsers7Days: number;
+    totalUsers30Days: number;
+    totalRuns: number;
+    bookmarkCount: number;
+    reviewRating: number;
+    lastRunStartedAt: string | null;
+    checkedAt: string;
+    error: string | null;
+}
+
+export interface UrlHealthCheck {
+    url: string;
+    ok: boolean;
+    status: number | null;
+    latencyMs: number;
+    checkedAt: string;
+    error: string | null;
+}
+
+export type UpgradeProposalPriority = 'HIGH' | 'MEDIUM' | 'LOW';
+
+export type UpgradeProposalCategory =
+    | 'NEW_NICHE'
+    | 'STOP_LOSS'
+    | 'PRICING_TUNE'
+    | 'INFRA_HEALTH'
+    | 'DATA_PIPELINE';
+
+export interface AlgorithmUpgradeProposal {
+    id: string;
+    priority: UpgradeProposalPriority;
+    category: UpgradeProposalCategory;
+    title: string;
+    evidence: string;
+    suggestedAction: string;
+    targetRepo: string;
+}
+
+export type RevenueCsvSource = 'apify' | 'partnerstack';
+
+export interface ParsedRevenueCsv {
+    source: RevenueCsvSource;
+    rowCount: number;
+    validRowCount: number;
+    skippedRowCount: number;
+    totalNetUsd: number;
+    earliestDate: string | null;
+    latestDate: string | null;
+}

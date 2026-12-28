@@ -1,6 +1,6 @@
 {
   "date": "2026-12-28",
-  "generatedAt": "2026-12-28T11:27:39.370Z",
+  "generatedAt": "2026-12-28T12:20:25.716Z",
   "keywords": [
     "llms",
     "mcp",
@@ -12,7 +12,7 @@
   "reports": [
     {
       "keyword": "llms",
-      "scannedAt": "2026-12-28T11:27:35.751Z",
+      "scannedAt": "2026-12-28T12:20:18.391Z",
       "totalActors": 100,
       "sampledActors": 100,
       "topActorUsers": 251743,
@@ -64,7 +64,7 @@
     },
     {
       "keyword": "mcp",
-      "scannedAt": "2026-12-28T11:27:36.909Z",
+      "scannedAt": "2026-12-28T12:20:20.741Z",
       "totalActors": 100,
       "sampledActors": 100,
       "topActorUsers": 796,
@@ -116,7 +116,7 @@
     },
     {
       "keyword": "sitemap",
-      "scannedAt": "2026-12-28T11:27:37.738Z",
+      "scannedAt": "2026-12-28T12:20:22.681Z",
       "totalActors": 100,
       "sampledActors": 100,
       "topActorUsers": 678,
@@ -168,7 +168,7 @@
     },
     {
       "keyword": "tech stack",
-      "scannedAt": "2026-12-28T11:27:38.028Z",
+      "scannedAt": "2026-12-28T12:20:23.533Z",
       "totalActors": 100,
       "sampledActors": 100,
       "topActorUsers": 1517,
@@ -220,7 +220,7 @@
     },
     {
       "keyword": "b2b leads",
-      "scannedAt": "2026-12-28T11:27:38.316Z",
+      "scannedAt": "2026-12-28T12:20:24.167Z",
       "totalActors": 100,
       "sampledActors": 100,
       "topActorUsers": 26357,
@@ -272,7 +272,7 @@
     },
     {
       "keyword": "ai agent",
-      "scannedAt": "2026-12-28T11:27:39.370Z",
+      "scannedAt": "2026-12-28T12:20:25.448Z",
       "totalActors": 100,
       "sampledActors": 100,
       "topActorUsers": 251743,

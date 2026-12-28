@@ -14,10 +14,13 @@
 - [x] Bổ sung **Sensitivity Analysis (Monte Carlo xác định)** trong `src/models/sensitivity.ts` cho `apifyPpeOptimizer` và `affiliateFunnelModel` để xuất khoảng tin cậy `P10 / P50 / P90`.
 - [x] Bổ sung `revenue-engine.code-workspace` cho multi-root workspace (`revenue-engine-lab`, `apify-mcp-site-intel`, `ai-stack-calc-web`).
 
-## `v1.2` — Tích hợp Số liệu Sau Phát hành
-- [ ] Import CSV báo cáo doanh thu thực từ Apify Console / PartnerStack vào `experiments/portfolio.json` để UCB1 cập nhật lại phân bổ `SCALE / ITERATE / KILL`.
+## `v1.2` — Tích hợp Số liệu Sau Phát hành & Đề xuất Tự động (Hoàn thành)
+- [x] Retry + timeout `20s` trong `apifyStoreScanner.ts` và cô lập lỗi theo từng từ khóa trong `snapshot:daily`.
+- [x] Live telemetry (`src/scanners/liveAssetsScanner.ts`) cho `maroon_jumpstart/apify-mcp-site-intel` và `https://giangj.github.io/ai-stack-calc-web/`.
+- [x] Import CSV báo cáo doanh thu thực từ Apify Console / PartnerStack (`src/importers/revenueCsvImporter.ts`, CLI `import:revenue`).
+- [x] Bộ sinh đề xuất nâng cấp tự động (`src/models/upgradeProposer.ts`, CLI `propose:upgrades`, `reports/upgrade-proposals.json`).
+- [x] GitHub Action `.github/workflows/weekly-upgrade-issue.yml` tạo/cập nhật Issue nhãn `auto-upgrade-proposal` khi có đề xuất `HIGH`.
 - [ ] Thêm bộ quét từ khóa so sánh SaaS & kiểm tra độ khó SEO công khai để tìm ý tưởng micro-tool thứ 2 cho `ai-stack-calc-web`.
-- [ ] Mở rộng đề xuất tự động ngách cho Actor thứ 2 (dùng chung nền tảng `apify-mcp-site-intel`).
 
 ## `v2.0` — Tự động hóa Vòng lặp Cải tiến
 - [ ] Thompson Sampling (Bayesian Bandit) thay thế/song hành với UCB1 cho dữ liệu thử nghiệm cỡ mẫu nhỏ.

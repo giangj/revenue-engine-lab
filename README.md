@@ -26,6 +26,14 @@ Repository chuyên biệt cho **thuật toán và mô hình tối ưu kiếm ti�
 - **`.github/workflows/daily-market-scan.yml`** — GitHub Action chạy tự động hằng ngày (`cron: '0 2 * * *'`, tức 09:00 GMT+7) và hỗ trợ `workflow_dispatch`, chạy `npm test` trước khi `npm run snapshot:daily` và chỉ commit `data/snapshots/` cùng `reports/latest-daily-report.md`.
 - **`revenue-engine.code-workspace`** — Multi-root workspace gộp `revenue-engine-lab`, `apify-mcp-site-intel` và `ai-stack-calc-web`.
 
+## Mở rộng `v1.2` (Resilient Scanner, Live Telemetry, Upgrade Proposer & CSV Importer)
+
+- **`src/scanners/apifyStoreScanner.ts`** — Timeout mặc định `20s`, retry với linear backoff (`maxRetries`, `retryDelayMs`) và cô lập lỗi theo từng từ khóa trong `snapshot:daily`.
+- **`src/scanners/liveAssetsScanner.ts`** — Thu thập telemetry read-only từ Apify Actor API (`maroon_jumpstart/apify-mcp-site-intel`) và kiểm tra HTTP health (`https://giangj.github.io/ai-stack-calc-web/`) không throw lỗi.
+- **`src/models/upgradeProposer.ts`** — Sinh đề xuất nâng cấp tự động theo độ ưu tiên (`HIGH` / `MEDIUM` / `LOW`) cho `INFRA_HEALTH`, `STOP_LOSS`, `NEW_NICHE`, `PRICING_TUNE` và `DATA_PIPELINE`.
+- **`src/importers/revenueCsvImporter.ts`** — Đọc CSV doanh thu chuẩn RFC-4180 từ Apify / PartnerStack và cập nhật bất biến vào `experiments/portfolio.json`.
+- **`.github/workflows/weekly-upgrade-issue.yml`** — GitHub Action chạy sáng thứ Hai (`cron: '30 2 * * 1'`) để xuất `reports/upgrade-proposals.json` và tạo/cập nhật Issue nhãn `auto-upgrade-proposal` khi có đề xuất `HIGH`.
+
 ## Chạy Nhanh tại Local
 
 ```powershell
@@ -48,8 +56,14 @@ npm run allocate
 # Quét trực tiếp khoảng trống ngách trên Apify Store API
 npm run scan:apify -- llms mcp sitemap "b2b directory"
 
-# Quét theo experiments/keywords.json, lưu snapshot ngày và xuất báo cáo Markdown
+# Quét theo experiments/keywords.json, lưu snapshot ngày và xuất báo cáo Markdown + proposals
 npm run snapshot:daily
+
+# Sinh đề xuất nâng cấp tự động (reports/upgrade-proposals.json)
+npm run propose:upgrades
+
+# Import CSV doanh thu (dry-run mặc định; thêm --apply để ghi vào experiments/portfolio.json)
+npm run import:revenue -- ./payout.csv apify apify-mcp-site-intel 1.5
 ```
 
 ## Tài liệu

@@ -20,7 +20,9 @@
     "allocate": "tsx src/cli.ts allocate",
     "scan:apify": "tsx src/cli.ts scan:apify",
     "sensitivity": "tsx src/cli.ts sensitivity",
-    "snapshot:daily": "tsx src/cli.ts snapshot:daily"
+    "snapshot:daily": "tsx src/cli.ts snapshot:daily",
+    "propose:upgrades": "tsx src/cli.ts propose:upgrades",
+    "import:revenue": "tsx src/cli.ts import:revenue"
   },
   "license": "MIT"
 }

@@ -1,10 +1,13 @@
 import type {
     AffiliateSensitivityResult,
+    AlgorithmUpgradeProposal,
     AllocationRecommendation,
     DailyMarketSnapshot,
     KeywordVelocity,
+    LiveActorStats,
     PpeSensitivityResult,
     ScoredOpportunity,
+    UrlHealthCheck,
 } from '../types.js';
 
 export interface DailyReportParams {
@@ -14,6 +17,17 @@ export interface DailyReportParams {
     ppeSensitivity: PpeSensitivityResult;
     affiliateSensitivity: AffiliateSensitivityResult;
     allocations: AllocationRecommendation[];
+    actorStats?: LiveActorStats[];
+    webHealth?: UrlHealthCheck[];
+    upgradeProposals?: AlgorithmUpgradeProposal[];
+}
+
+export function escapeMdCell(value: unknown): string {
+    return String(value ?? '')
+        .replace(/\r?\n/g, ' ')
+        .replace(/\|/g, '\\|')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;');
 }
 
 export function renderDailyMarkdownReport(params: DailyReportParams): string {
@@ -24,6 +38,9 @@ export function renderDailyMarkdownReport(params: DailyReportParams): string {
         ppeSensitivity,
         affiliateSensitivity,
         allocations,
+        actorStats,
+        webHealth,
+        upgradeProposals,
     } = params;
 
     const velocityByKeyword = new Map(velocities.map((v) => [v.keyword, v]));
@@ -40,25 +57,25 @@ export function renderDailyMarkdownReport(params: DailyReportParams): string {
         const velocityPerDay = vel ? `${vel.topUsersVelocityPerDay}/day` : '0/day';
         const signal = vel?.momentumSignal ?? 'BASELINE_ONLY';
         const boost = vel?.velocityBoost ?? 0;
-        return `| ${kw} | ${gapScore} | ${gapDelta} | ${topUsers} | ${velocityPerDay} | ${signal} | ${boost} |`;
+        return `| ${escapeMdCell(kw)} | ${escapeMdCell(gapScore)} | ${escapeMdCell(gapDelta)} | ${escapeMdCell(topUsers)} | ${escapeMdCell(velocityPerDay)} | ${escapeMdCell(signal)} | ${escapeMdCell(boost)} |`;
     });
 
     const oppRows = opportunities.map(
         (o) =>
-            `| ${o.id} | ${o.decision} | ${o.compositeScore} | $${o.expectedMonthlyNetUsd} | ${o.paybackMonths ?? '-'} |`,
+            `| ${escapeMdCell(o.id)} | ${escapeMdCell(o.decision)} | ${escapeMdCell(o.compositeScore)} | $${escapeMdCell(o.expectedMonthlyNetUsd)} | ${escapeMdCell(o.paybackMonths ?? '-')} |`,
     );
 
     const allocRows = allocations.map(
         (a) =>
-            `| ${a.id} | ${a.action} | ${a.trials} | $${a.observedNetPerHourUsd}/hr | ${a.ucb1Score} | ${a.recommendedHoursSharePct}% | ${a.rationale} |`,
+            `| ${escapeMdCell(a.id)} | ${escapeMdCell(a.action)} | ${escapeMdCell(a.trials)} | $${escapeMdCell(a.observedNetPerHourUsd)}/hr | ${escapeMdCell(a.ucb1Score)} | ${escapeMdCell(a.recommendedHoursSharePct)}% | ${escapeMdCell(a.rationale)} |`,
     );
 
-    return [
+    const lines: string[] = [
         `# Daily Market & Revenue Report — ${snapshot.date}`,
         '',
         `- **Snapshot Date**: \`${snapshot.date}\``,
         `- **Generated At**: \`${snapshot.generatedAt}\``,
-        `- **Tracked Keywords**: ${snapshot.keywords.join(', ')}`,
+        `- **Tracked Keywords**: ${snapshot.keywords.map(escapeMdCell).join(', ')}`,
         '',
         '## 1. Apify Store Gap & Keyword Velocity',
         '',
@@ -94,5 +111,61 @@ export function renderDailyMarkdownReport(params: DailyReportParams): string {
         '| :--- | :--- | ---: | ---: | ---: | ---: | :--- |',
         ...allocRows,
         '',
-    ].join('\n');
+    ];
+
+    if (actorStats !== undefined || webHealth !== undefined) {
+        lines.push('## 5. Live Assets & Product Telemetry', '');
+
+        if (actorStats !== undefined && actorStats.length > 0) {
+            lines.push(
+                '### Apify Actors',
+                '',
+                '| Actor | OK | Public | Users (7d / 30d / Total) | Runs | Rating | Error |',
+                '| :--- | :--- | :--- | ---: | ---: | ---: | :--- |',
+                ...actorStats.map(
+                    (a) =>
+                        `| ${escapeMdCell(a.slug)} | ${a.ok ? 'YES' : 'NO'} | ${a.isPublic ? 'YES' : 'NO'} | ${a.totalUsers7Days} / ${a.totalUsers30Days} / ${a.totalUsers} | ${a.totalRuns} | ${a.reviewRating} | ${escapeMdCell(a.error ?? '-')} |`,
+                ),
+                '',
+            );
+        }
+
+        if (webHealth !== undefined && webHealth.length > 0) {
+            lines.push(
+                '### Web Products',
+                '',
+                '| URL | OK | Status | Latency (ms) | Error |',
+                '| :--- | :--- | ---: | ---: | :--- |',
+                ...webHealth.map(
+                    (w) =>
+                        `| ${escapeMdCell(w.url)} | ${w.ok ? 'YES' : 'NO'} | ${escapeMdCell(w.status ?? '-')} | ${w.latencyMs} | ${escapeMdCell(w.error ?? '-')} |`,
+                ),
+                '',
+            );
+        }
+
+        if ((!actorStats || actorStats.length === 0) && (!webHealth || webHealth.length === 0)) {
+            lines.push('No live asset telemetry collected.', '');
+        }
+    }
+
+    if (upgradeProposals !== undefined) {
+        lines.push('## 6. Automated Algorithm Upgrade Proposals', '');
+
+        if (upgradeProposals.length === 0) {
+            lines.push('No upgrade proposals triggered.', '');
+        } else {
+            lines.push(
+                '| Priority | Category | ID | Title | Evidence | Action | Target Repo |',
+                '| :--- | :--- | :--- | :--- | :--- | :--- | :--- |',
+                ...upgradeProposals.map(
+                    (p) =>
+                        `| ${escapeMdCell(p.priority)} | ${escapeMdCell(p.category)} | ${escapeMdCell(p.id)} | ${escapeMdCell(p.title)} | ${escapeMdCell(p.evidence)} | ${escapeMdCell(p.suggestedAction)} | ${escapeMdCell(p.targetRepo)} |`,
+                ),
+                '',
+            );
+        }
+    }
+
+    return lines.join('\n');
 }
