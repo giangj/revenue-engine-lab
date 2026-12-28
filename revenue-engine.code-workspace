@@ -13,6 +13,18 @@
       "path": "../apify-b2b-contact-enricher"
     },
     {
+      "name": "apify-shopify-woo-scraper (Actor #3)",
+      "path": "../apify-shopify-woo-scraper"
+    },
+    {
+      "name": "apify-ats-jobs-scraper (Actor #4)",
+      "path": "../apify-ats-jobs-scraper"
+    },
+    {
+      "name": "apify-ssl-broken-link-auditor (Actor #5)",
+      "path": "../apify-ssl-broken-link-auditor"
+    },
+    {
       "name": "ai-stack-calc-web (Micro-Tool)",
       "path": "../ai-stack-calc-web"
     }

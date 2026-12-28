@@ -24,6 +24,42 @@
     "notes": "Actor #2 targeting verified top paid niches (contact scraper MedTop10=1,376 users, company enrichment MedTop10=410 users): https://apify.com/maroon_jumpstart/apify-b2b-contact-enricher?fpr=x69q1l"
   },
   {
+    "id": "apify-shopify-woo-scraper",
+    "name": "Apify Actor + MCP Server (Shopify & WooCommerce Product/Pricing Scraper)",
+    "category": "apify-actor",
+    "repoUrl": "https://github.com/giangj/apify-shopify-woo-scraper",
+    "status": "active",
+    "trials": 0,
+    "cumulativeNetUsd": 0,
+    "cumulativeOwnerHours": 0.4,
+    "priorExpectedNetPerHourUsd": 25,
+    "notes": "Actor #3 live on Apify Store: https://apify.com/maroon_jumpstart/apify-shopify-woo-scraper?fpr=x69q1l"
+  },
+  {
+    "id": "apify-ats-jobs-scraper",
+    "name": "Apify Actor + MCP Server (Greenhouse, Lever & Ashby ATS Jobs Scraper)",
+    "category": "apify-actor",
+    "repoUrl": "https://github.com/giangj/apify-ats-jobs-scraper",
+    "status": "active",
+    "trials": 0,
+    "cumulativeNetUsd": 0,
+    "cumulativeOwnerHours": 0.4,
+    "priorExpectedNetPerHourUsd": 24,
+    "notes": "Actor #4 live on Apify Store: https://apify.com/maroon_jumpstart/apify-ats-jobs-scraper?fpr=x69q1l"
+  },
+  {
+    "id": "apify-ssl-broken-link-auditor",
+    "name": "Apify Actor + MCP Server (URL Status, SSL/TLS & Broken Link Checker)",
+    "category": "apify-actor",
+    "repoUrl": "https://github.com/giangj/apify-ssl-broken-link-auditor",
+    "status": "active",
+    "trials": 0,
+    "cumulativeNetUsd": 0,
+    "cumulativeOwnerHours": 0.4,
+    "priorExpectedNetPerHourUsd": 23,
+    "notes": "Actor #5 (slot 5/5): https://apify.com/maroon_jumpstart/apify-ssl-broken-link-auditor?fpr=x69q1l"
+  },
+  {
     "id": "ai-stack-calc-web",
     "name": "Free AI Cost & Automation ROI Calculator (SaaS Affiliate)",
     "category": "micro-tool-affiliate",

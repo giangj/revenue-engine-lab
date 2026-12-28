@@ -29,6 +29,9 @@ const rootDir = resolve(__dirname, '..');
 const TRACKED_APIFY_ACTORS = [
     'maroon_jumpstart/apify-mcp-site-intel',
     'maroon_jumpstart/apify-b2b-contact-enricher',
+    'maroon_jumpstart/apify-shopify-woo-scraper',
+    'maroon_jumpstart/apify-ats-jobs-scraper',
+    'maroon_jumpstart/apify-ssl-broken-link-auditor',
 ];
 const TRACKED_WEB_URLS = ['https://giangj.github.io/ai-stack-calc-web/'];
 
