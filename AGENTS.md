@@ -35,6 +35,21 @@ Both scheduled automations (`C:\Users\anhgi\.gemini\config\sidecars\daily-revenu
   - Preserve `builtin: "schedule"`, `restart_policy: "always"`, valid `CRON_TZ=Asia/Ho_Chi_Minh ...`, and `"--"` separator before the prompt.
   - Never add wildcard permission grants, never touch `config.json` / `ManageSidecar`, and never weaken ToS, CAPTCHA, KYC, 2FA, or anti-spam guardrails.
 
+## Zero-Leakage Monetization Invariant
+- **NEVER** render `isPlaceholder: true` cards or `$0` unverified affiliate links on live production UI.
+- Every visible outbound CTA in production must point to a verified revenue-generating link (e.g. `?fpr=x69q1l` or a live paid Apify Actor) and be guarded by an automated unit test.
+- Keep disabled placeholder entries in config only as dormant records until verified referral links exist.
+
+## Vietnam Payout & Affiliate Eligibility Gate
+- Owner receives payouts directly via **VPBank (`VPBKVNVX`)** and does **NOT** have a Wise account.
+- Before filling or submitting any affiliate application, verify:
+  1. Direct VN bank transfer or Stripe Connect payout support without requiring Wise (skip programs like Make.com in-house affiliate until Wise exists).
+  2. Eligibility requirements such as custom domain, traffic, or social channels (do **not** re-apply to n8n PartnerStack until those exist).
+
+## Approval-Only Interaction Contract
+- Execute the full delivery loop autonomously: research → code → test → build → commit/push → merge PR → verify CI/live production, plus logged-in browser actions.
+- Pause and ask the user **only** at mandatory human gates: CAPTCHA/Turnstile, 2FA/OAuth login walls, KYC identity checks, legal T&C checkboxes, banking/payment/Wise details, or explicit `/learn` proposal approval.
+
 ## Cycle Checklist
 - Before shipping, verify the change directly improves uptime, discoverability, user activation, or conversion to `$ > 0`.
 - Leave all local workspace repositories on `main` with a clean working tree (`git status --short` empty).
