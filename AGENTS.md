@@ -24,6 +24,17 @@ The owner has granted full standing authority to execute end-to-end across all 7
   - Whenever `ai-stack-calc-web` changes on `main`, verify `CI & Deploy GitHub Pages` succeeds and HTTP 200 on `/`, `/llms.txt`, `/robots.txt`, and `/sitemap.xml`.
 - **Only escalate to the user** when strictly blocked by hard boundaries: CAPTCHA/Turnstile, 2FA/login wall, KYC, T&C, or banking/payment flows.
 
+## Self-Evolving Automation Loop
+Both scheduled automations (`C:\Users\anhgi\.gemini\config\sidecars\daily-revenue-engine-check\sidecar.json` and `C:\Users\anhgi\.gemini\config\sidecars\weekly-algorithm-upgrade-pr\sidecar.json`) and this `AGENTS.md` are living revenue-generating code—never static checklists.
+
+- At the end of each cycle, audit **traction (`u7`/`u30`/paid runs/revenue)** and **automation ROI**:
+  - If a step is obsolete, redundant, or failing to move `u7`/`u30`/`$ > 0` across cycles, evolve the prompt, focus targets, or growth tactics inside `sidecar.json` and `AGENTS.md`.
+  - Rotate focus toward the active bottleneck: Store ranking/output quality → legitimate organic distribution & templates → Web Calculator SEO/CTR → new high-velocity Actor or pricing optimization.
+- **Self-upgrade safety invariants** (mandatory on every edit):
+  - Validate JSON immediately via `node -e "JSON.parse(require('fs').readFileSync('<path>','utf8'))"`.
+  - Preserve `builtin: "schedule"`, `restart_policy: "always"`, valid `CRON_TZ=Asia/Ho_Chi_Minh ...`, and `"--"` separator before the prompt.
+  - Never add wildcard permission grants, never touch `config.json` / `ManageSidecar`, and never weaken ToS, CAPTCHA, KYC, 2FA, or anti-spam guardrails.
+
 ## Cycle Checklist
 - Before shipping, verify the change directly improves uptime, discoverability, user activation, or conversion to `$ > 0`.
 - Leave all local workspace repositories on `main` with a clean working tree (`git status --short` empty).
