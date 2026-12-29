@@ -1,26 +1,26 @@
-# Daily Market & Revenue Report — 2026-12-28
+# Daily Market & Revenue Report — 2026-12-29
 
-- **Snapshot Date**: `2026-12-28`
-- **Generated At**: `2026-12-28T13:17:35.105Z`
+- **Snapshot Date**: `2026-12-29`
+- **Generated At**: `2026-12-29T02:00:54.537Z`
 - **Tracked Keywords**: llms, mcp, sitemap, tech stack, b2b leads, ai agent, contact scraper, company enrichment, shopify scraper, woocommerce, greenhouse jobs, broken link checker, ssl checker
 
 ## 1. Apify Store Gap & Keyword Velocity
 
 | Keyword | Gap Score | Gap Delta | Top Users | Velocity | Momentum | Boost |
 | :--- | ---: | ---: | ---: | ---: | :--- | ---: |
-| contact scraper | 73.1 | +0 | 97308 | 0/day | BASELINE_ONLY | 0 |
-| ai agent | 73 | +0 | 251743 | 0/day | BASELINE_ONLY | 0 |
-| llms | 72.7 | +0 | 251743 | 0/day | BASELINE_ONLY | 0 |
-| b2b leads | 68.1 | +0 | 26357 | 0/day | BASELINE_ONLY | 0 |
-| woocommerce | 66.5 | +0 | 17621 | 0/day | BASELINE_ONLY | 0 |
-| company enrichment | 64.4 | +0 | 10541 | 0/day | BASELINE_ONLY | 0 |
-| ssl checker | 63.3 | +0 | 7877 | 0/day | BASELINE_ONLY | 0 |
-| shopify scraper | 59.4 | +0 | 2814 | 0/day | BASELINE_ONLY | 0 |
-| broken link checker | 56.8 | +0 | 1706 | 0/day | BASELINE_ONLY | 0 |
-| greenhouse jobs | 56.7 | +0 | 1459 | 0/day | BASELINE_ONLY | 0 |
-| tech stack | 56.4 | +0 | 1517 | 0/day | BASELINE_ONLY | 0 |
-| mcp | 53.5 | +0 | 796 | 0/day | BASELINE_ONLY | 0 |
-| sitemap | 53.2 | +0 | 678 | 0/day | BASELINE_ONLY | 0 |
+| ai agent | 73 | +0 | 253589 | 1846/day | ACCELERATING | 6 |
+| llms | 72.7 | +0 | 253589 | 1846/day | ACCELERATING | 6 |
+| contact scraper | 72.9 | -0.2 | 97352 | 44/day | ACCELERATING | 1.61 |
+| b2b leads | 68.1 | +0 | 26363 | 6/day | ACCELERATING | 0.5 |
+| woocommerce | 66.6 | +0.1 | 17635 | 14/day | ACCELERATING | 0.64 |
+| company enrichment | 64.5 | +0.1 | 10541 | 0/day | STABLE | 0.08 |
+| ssl checker | 63.3 | +0 | 7905 | 28/day | ACCELERATING | 1.12 |
+| shopify scraper | 59.4 | +0 | 2823 | 9/day | ACCELERATING | 0.5 |
+| broken link checker | 56.9 | +0.1 | 1737 | 31/day | ACCELERATING | 1.32 |
+| greenhouse jobs | 56.8 | +0.1 | 1459 | 0/day | STABLE | 0.08 |
+| tech stack | 56.5 | +0.1 | 1517 | 0/day | STABLE | 0.08 |
+| mcp | 53.5 | +0 | 797 | 1/day | STABLE | 0.04 |
+| sitemap | 53.2 | +0 | 678 | 0/day | STABLE | 0 |
 
 ## 2. Monte Carlo Sensitivity (P10 / P50 / P90)
 
@@ -69,23 +69,25 @@
 
 ### Apify Actors
 
-| Actor | OK | Public | Users (7d / 30d / Total) | Runs | Rating | Error |
-| :--- | :--- | :--- | ---: | ---: | ---: | :--- |
-| maroon_jumpstart/apify-mcp-site-intel | YES | YES | 0 / 0 / 1 | 1 | 0 | - |
-| maroon_jumpstart/apify-b2b-contact-enricher | YES | YES | 0 / 0 / 1 | 1 | 0 | - |
-| maroon_jumpstart/apify-shopify-woo-scraper | YES | YES | 0 / 0 / 1 | 1 | 0 | - |
-| maroon_jumpstart/apify-ats-jobs-scraper | YES | YES | 0 / 0 / 1 | 1 | 0 | - |
-| maroon_jumpstart/apify-ssl-broken-link-auditor | YES | YES | 0 / 0 / 1 | 1 | 0 | - |
+| Actor | OK | Public | Pricing | Builds | Users (7d / 30d / Total) | Runs | Rating | Notice | Error |
+| :--- | :--- | :--- | :--- | ---: | ---: | ---: | ---: | :--- | :--- |
+| maroon_jumpstart/apify-mcp-site-intel | YES | YES | PAY_PER_EVENT | 3 | 0 / 0 / 1 | 1 | 0 | - | - |
+| maroon_jumpstart/apify-b2b-contact-enricher | YES | YES | PAY_PER_EVENT | 2 | 0 / 0 / 1 | 1 | 0 | - | - |
+| maroon_jumpstart/apify-shopify-woo-scraper | YES | YES | PAY_PER_EVENT | 2 | 0 / 0 / 1 | 1 | 0 | - | - |
+| maroon_jumpstart/apify-ats-jobs-scraper | YES | YES | PAY_PER_EVENT | 2 | 0 / 0 / 1 | 1 | 0 | - | - |
+| maroon_jumpstart/apify-ssl-broken-link-auditor | YES | YES | PAY_PER_EVENT | 2 | 0 / 0 / 1 | 2 | 0 | - | - |
 
 ### Web Products
 
 | URL | OK | Status | Latency (ms) | Error |
 | :--- | :--- | ---: | ---: | :--- |
-| https://giangj.github.io/ai-stack-calc-web/ | YES | 200 | 557 | - |
+| https://giangj.github.io/ai-stack-calc-web/ | YES | 200 | 578 | - |
+| https://giangj.github.io/ai-stack-calc-web/llms.txt | YES | 200 | 576 | - |
+| https://giangj.github.io/ai-stack-calc-web/robots.txt | YES | 200 | 576 | - |
+| https://giangj.github.io/ai-stack-calc-web/sitemap.xml | YES | 200 | 597 | - |
 
 ## 6. Automated Algorithm Upgrade Proposals
 
 | Priority | Category | ID | Title | Evidence | Action | Target Repo |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| HIGH | STOP_LOSS | stop-loss-legacy-thin-blog-test | Stop-loss triggered (KILL): Baseline Control: Thin AI Review Blog (Simulated Losing Arm) | trials=8, netPerHour=$-3.75/hr, ucb1=2.54 | Pause or retire 'legacy-thin-blog-test' and reallocate owner hours to SCALE/ITERATE arms. | revenue-engine-lab |
-| LOW | DATA_PIPELINE | data-pipeline-min-snapshots | Collect at least 3 daily snapshots before tuning weights | snapshotCount=1 (&lt; 3) | Keep daily-market-scan running until &gt;= 3 snapshots accumulate before tuning scoring weights. | revenue-engine-lab |
+| LOW | DATA_PIPELINE | data-pipeline-min-snapshots | Collect at least 3 daily snapshots before tuning weights | snapshotCount=2 (&lt; 3) | Keep daily-market-scan running until &gt;= 3 snapshots accumulate before tuning scoring weights. | revenue-engine-lab |
