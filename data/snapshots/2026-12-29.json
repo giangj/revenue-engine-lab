@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "generatedAt": "2026-12-29T09:01:27.132Z",
+  "generatedAt": "2026-12-29T09:18:06.544Z",
   "keywords": [
     "llms",
     "mcp",
@@ -19,7 +19,7 @@
   "reports": [
     {
       "keyword": "llms",
-      "scannedAt": "2026-12-29T09:01:17.189Z",
+      "scannedAt": "2026-12-29T09:18:00.091Z",
       "totalActors": 100,
       "sampledActors": 100,
       "topActorUsers": 253589,
@@ -71,7 +71,7 @@
     },
     {
       "keyword": "mcp",
-      "scannedAt": "2026-12-29T09:01:18.417Z",
+      "scannedAt": "2026-12-29T09:18:00.798Z",
       "totalActors": 100,
       "sampledActors": 100,
       "topActorUsers": 797,
@@ -123,7 +123,7 @@
     },
     {
       "keyword": "sitemap",
-      "scannedAt": "2026-12-29T09:01:18.710Z",
+      "scannedAt": "2026-12-29T09:18:01.382Z",
       "totalActors": 100,
       "sampledActors": 100,
       "topActorUsers": 678,
@@ -175,7 +175,7 @@
     },
     {
       "keyword": "tech stack",
-      "scannedAt": "2026-12-29T09:01:19.008Z",
+      "scannedAt": "2026-12-29T09:18:01.436Z",
       "totalActors": 100,
       "sampledActors": 100,
       "topActorUsers": 1517,
@@ -227,7 +227,7 @@
     },
     {
       "keyword": "b2b leads",
-      "scannedAt": "2026-12-29T09:01:19.973Z",
+      "scannedAt": "2026-12-29T09:18:02.191Z",
       "totalActors": 100,
       "sampledActors": 100,
       "topActorUsers": 26363,
@@ -279,7 +279,7 @@
     },
     {
       "keyword": "ai agent",
-      "scannedAt": "2026-12-29T09:01:20.991Z",
+      "scannedAt": "2026-12-29T09:18:02.971Z",
       "totalActors": 100,
       "sampledActors": 100,
       "topActorUsers": 253589,
@@ -331,7 +331,7 @@
     },
     {
       "keyword": "contact scraper",
-      "scannedAt": "2026-12-29T09:01:22.158Z",
+      "scannedAt": "2026-12-29T09:18:03.848Z",
       "totalActors": 100,
       "sampledActors": 100,
       "topActorUsers": 97352,
@@ -383,7 +383,7 @@
     },
     {
       "keyword": "company enrichment",
-      "scannedAt": "2026-12-29T09:01:23.228Z",
+      "scannedAt": "2026-12-29T09:18:03.911Z",
       "totalActors": 100,
       "sampledActors": 100,
       "topActorUsers": 10541,
@@ -435,7 +435,7 @@
     },
     {
       "keyword": "shopify scraper",
-      "scannedAt": "2026-12-29T09:01:24.235Z",
+      "scannedAt": "2026-12-29T09:18:03.956Z",
       "totalActors": 100,
       "sampledActors": 100,
       "topActorUsers": 2823,
@@ -487,7 +487,7 @@
     },
     {
       "keyword": "woocommerce",
-      "scannedAt": "2026-12-29T09:01:24.947Z",
+      "scannedAt": "2026-12-29T09:18:04.664Z",
       "totalActors": 100,
       "sampledActors": 100,
       "topActorUsers": 17635,
@@ -539,7 +539,7 @@
     },
     {
       "keyword": "greenhouse jobs",
-      "scannedAt": "2026-12-29T09:01:25.251Z",
+      "scannedAt": "2026-12-29T09:18:04.710Z",
       "totalActors": 100,
       "sampledActors": 100,
       "topActorUsers": 1459,
@@ -591,7 +591,7 @@
     },
     {
       "keyword": "broken link checker",
-      "scannedAt": "2026-12-29T09:01:25.533Z",
+      "scannedAt": "2026-12-29T09:18:05.428Z",
       "totalActors": 100,
       "sampledActors": 100,
       "topActorUsers": 1737,
@@ -643,7 +643,7 @@
     },
     {
       "keyword": "ssl checker",
-      "scannedAt": "2026-12-29T09:01:26.507Z",
+      "scannedAt": "2026-12-29T09:18:06.184Z",
       "totalActors": 100,
       "sampledActors": 100,
       "topActorUsers": 7905,
