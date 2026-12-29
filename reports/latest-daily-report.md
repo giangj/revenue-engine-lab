@@ -1,24 +1,24 @@
 # Daily Market & Revenue Report — 2026-12-29
 
 - **Snapshot Date**: `2026-12-29`
-- **Generated At**: `2026-12-29T09:18:06.544Z`
+- **Generated At**: `2026-12-29T16:01:51.909Z`
 - **Tracked Keywords**: llms, mcp, sitemap, tech stack, b2b leads, ai agent, contact scraper, company enrichment, shopify scraper, woocommerce, greenhouse jobs, broken link checker, ssl checker
 
 ## 1. Apify Store Gap & Keyword Velocity
 
 | Keyword | Gap Score | Gap Delta | Top Users | Velocity | Momentum | Boost |
 | :--- | ---: | ---: | ---: | ---: | :--- | ---: |
-| ai agent | 72.9 | -0.1 | 253589 | 1846/day | ACCELERATING | 5.93 |
-| llms | 72.7 | +0 | 253589 | 1846/day | ACCELERATING | 6 |
-| contact scraper | 72.9 | -0.2 | 97352 | 44/day | ACCELERATING | 1.61 |
-| b2b leads | 68.1 | +0 | 26363 | 6/day | ACCELERATING | 0.5 |
-| woocommerce | 66.6 | +0.1 | 17635 | 14/day | ACCELERATING | 0.64 |
-| company enrichment | 64.4 | +0 | 10541 | 0/day | STABLE | 0 |
-| ssl checker | 63.1 | -0.2 | 7905 | 28/day | ACCELERATING | 0.97 |
-| shopify scraper | 59.4 | +0 | 2823 | 9/day | ACCELERATING | 0.5 |
-| broken link checker | 56.9 | +0.1 | 1737 | 31/day | ACCELERATING | 1.32 |
+| llms | 72.9 | +0.2 | 255638 | 3895/day | ACCELERATING | 6.15 |
+| ai agent | 72.7 | -0.3 | 255638 | 3895/day | ACCELERATING | 5.78 |
+| contact scraper | 73.1 | +0 | 97395 | 87/day | ACCELERATING | 3.48 |
+| b2b leads | 68.1 | +0 | 26380 | 23/day | ACCELERATING | 0.92 |
+| woocommerce | 66.6 | +0.1 | 17656 | 35/day | ACCELERATING | 1.48 |
+| ssl checker | 63.1 | -0.2 | 7938 | 61/day | ACCELERATING | 2.29 |
+| company enrichment | 64.4 | +0 | 10542 | 1/day | STABLE | 0.04 |
+| broken link checker | 57.1 | +0.3 | 1826 | 120/day | ACCELERATING | 5.02 |
+| shopify scraper | 59.4 | +0 | 2830 | 16/day | ACCELERATING | 0.64 |
 | greenhouse jobs | 56.8 | +0.1 | 1459 | 0/day | STABLE | 0.08 |
-| tech stack | 56.4 | +0 | 1517 | 0/day | STABLE | 0 |
+| tech stack | 56.2 | -0.2 | 1517 | 0/day | STABLE | -0.15 |
 | mcp | 53.5 | +0 | 797 | 1/day | STABLE | 0.04 |
 | sitemap | 53.2 | +0 | 678 | 0/day | STABLE | 0 |
 
@@ -81,10 +81,10 @@
 
 | URL | OK | Status | Latency (ms) | Error |
 | :--- | :--- | ---: | ---: | :--- |
-| https://giangj.github.io/ai-stack-calc-web/ | YES | 200 | 245 | - |
-| https://giangj.github.io/ai-stack-calc-web/llms.txt | YES | 200 | 356 | - |
-| https://giangj.github.io/ai-stack-calc-web/robots.txt | YES | 200 | 191 | - |
-| https://giangj.github.io/ai-stack-calc-web/sitemap.xml | YES | 200 | 232 | - |
+| https://giangj.github.io/ai-stack-calc-web/ | YES | 200 | 495 | - |
+| https://giangj.github.io/ai-stack-calc-web/llms.txt | YES | 200 | 545 | - |
+| https://giangj.github.io/ai-stack-calc-web/robots.txt | YES | 200 | 544 | - |
+| https://giangj.github.io/ai-stack-calc-web/sitemap.xml | YES | 200 | 545 | - |
 
 ## 6. Automated Algorithm Upgrade Proposals
 
