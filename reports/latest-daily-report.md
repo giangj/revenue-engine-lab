@@ -1,24 +1,24 @@
 # Daily Market & Revenue Report — 2026-12-29
 
 - **Snapshot Date**: `2026-12-29`
-- **Generated At**: `2026-12-29T02:00:54.537Z`
+- **Generated At**: `2026-12-29T09:01:27.132Z`
 - **Tracked Keywords**: llms, mcp, sitemap, tech stack, b2b leads, ai agent, contact scraper, company enrichment, shopify scraper, woocommerce, greenhouse jobs, broken link checker, ssl checker
 
 ## 1. Apify Store Gap & Keyword Velocity
 
 | Keyword | Gap Score | Gap Delta | Top Users | Velocity | Momentum | Boost |
 | :--- | ---: | ---: | ---: | ---: | :--- | ---: |
-| ai agent | 73 | +0 | 253589 | 1846/day | ACCELERATING | 6 |
+| ai agent | 72.9 | -0.1 | 253589 | 1846/day | ACCELERATING | 5.93 |
 | llms | 72.7 | +0 | 253589 | 1846/day | ACCELERATING | 6 |
 | contact scraper | 72.9 | -0.2 | 97352 | 44/day | ACCELERATING | 1.61 |
 | b2b leads | 68.1 | +0 | 26363 | 6/day | ACCELERATING | 0.5 |
 | woocommerce | 66.6 | +0.1 | 17635 | 14/day | ACCELERATING | 0.64 |
-| company enrichment | 64.5 | +0.1 | 10541 | 0/day | STABLE | 0.08 |
-| ssl checker | 63.3 | +0 | 7905 | 28/day | ACCELERATING | 1.12 |
+| company enrichment | 64.4 | +0 | 10541 | 0/day | STABLE | 0 |
+| ssl checker | 63.1 | -0.2 | 7905 | 28/day | ACCELERATING | 0.97 |
 | shopify scraper | 59.4 | +0 | 2823 | 9/day | ACCELERATING | 0.5 |
 | broken link checker | 56.9 | +0.1 | 1737 | 31/day | ACCELERATING | 1.32 |
 | greenhouse jobs | 56.8 | +0.1 | 1459 | 0/day | STABLE | 0.08 |
-| tech stack | 56.5 | +0.1 | 1517 | 0/day | STABLE | 0.08 |
+| tech stack | 56.4 | +0 | 1517 | 0/day | STABLE | 0 |
 | mcp | 53.5 | +0 | 797 | 1/day | STABLE | 0.04 |
 | sitemap | 53.2 | +0 | 678 | 0/day | STABLE | 0 |
 
@@ -72,7 +72,7 @@
 | Actor | OK | Public | Pricing | Builds | Users (7d / 30d / Total) | Runs | Rating | Notice | Error |
 | :--- | :--- | :--- | :--- | ---: | ---: | ---: | ---: | :--- | :--- |
 | maroon_jumpstart/apify-mcp-site-intel | YES | YES | PAY_PER_EVENT | 3 | 0 / 0 / 1 | 1 | 0 | - | - |
-| maroon_jumpstart/apify-b2b-contact-enricher | YES | YES | PAY_PER_EVENT | 2 | 0 / 0 / 1 | 1 | 0 | - | - |
+| maroon_jumpstart/apify-b2b-contact-enricher | YES | YES | PAY_PER_EVENT | 3 | 0 / 0 / 1 | 2 | 0 | - | - |
 | maroon_jumpstart/apify-shopify-woo-scraper | YES | YES | PAY_PER_EVENT | 2 | 0 / 0 / 1 | 1 | 0 | - | - |
 | maroon_jumpstart/apify-ats-jobs-scraper | YES | YES | PAY_PER_EVENT | 2 | 0 / 0 / 1 | 1 | 0 | - | - |
 | maroon_jumpstart/apify-ssl-broken-link-auditor | YES | YES | PAY_PER_EVENT | 2 | 0 / 0 / 1 | 2 | 0 | - | - |
@@ -81,10 +81,10 @@
 
 | URL | OK | Status | Latency (ms) | Error |
 | :--- | :--- | ---: | ---: | :--- |
-| https://giangj.github.io/ai-stack-calc-web/ | YES | 200 | 578 | - |
-| https://giangj.github.io/ai-stack-calc-web/llms.txt | YES | 200 | 576 | - |
-| https://giangj.github.io/ai-stack-calc-web/robots.txt | YES | 200 | 576 | - |
-| https://giangj.github.io/ai-stack-calc-web/sitemap.xml | YES | 200 | 597 | - |
+| https://giangj.github.io/ai-stack-calc-web/ | YES | 200 | 520 | - |
+| https://giangj.github.io/ai-stack-calc-web/llms.txt | YES | 200 | 620 | - |
+| https://giangj.github.io/ai-stack-calc-web/robots.txt | YES | 200 | 557 | - |
+| https://giangj.github.io/ai-stack-calc-web/sitemap.xml | YES | 200 | 620 | - |
 
 ## 6. Automated Algorithm Upgrade Proposals
 
