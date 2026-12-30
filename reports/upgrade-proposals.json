@@ -1,16 +1,6 @@
 {
-  "generatedAt": "2026-12-29T16:01:51.909Z",
-  "snapshotCount": 2,
+  "generatedAt": "2026-12-30T02:01:28.572Z",
+  "snapshotCount": 3,
   "highPriorityCount": 0,
-  "proposals": [
-    {
-      "id": "data-pipeline-min-snapshots",
-      "priority": "LOW",
-      "category": "DATA_PIPELINE",
-      "title": "Collect at least 3 daily snapshots before tuning weights",
-      "evidence": "snapshotCount=2 (< 3)",
-      "suggestedAction": "Keep daily-market-scan running until >= 3 snapshots accumulate before tuning scoring weights.",
-      "targetRepo": "revenue-engine-lab"
-    }
-  ]
+  "proposals": []
 }

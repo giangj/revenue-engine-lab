@@ -1,0 +1,697 @@
+{
+  "date": "2026-12-30",
+  "generatedAt": "2026-12-30T02:01:28.572Z",
+  "keywords": [
+    "llms",
+    "mcp",
+    "sitemap",
+    "tech stack",
+    "b2b leads",
+    "ai agent",
+    "contact scraper",
+    "company enrichment",
+    "shopify scraper",
+    "woocommerce",
+    "greenhouse jobs",
+    "broken link checker",
+    "ssl checker"
+  ],
+  "reports": [
+    {
+      "keyword": "llms",
+      "scannedAt": "2026-12-30T02:01:18.107Z",
+      "totalActors": 100,
+      "sampledActors": 100,
+      "topActorUsers": 255638,
+      "medianUsers": 2,
+      "ppeSharePct": 96,
+      "opportunityGapScore": 72.7,
+      "topActors": [
+        {
+          "id": "3ox4R101TgZz67sLr",
+          "username": "apify",
+          "name": "rag-web-browser",
+          "title": "RAG Web Browser",
+          "totalUsers": 255638,
+          "pricingModel": "PAY_PER_EVENT"
+        },
+        {
+          "id": "kkCvihfaNzbFBeWjM",
+          "username": "pumpkinapi",
+          "name": "website-content-crawler",
+          "title": "Website Content Crawler",
+          "totalUsers": 504,
+          "pricingModel": "PAY_PER_EVENT"
+        },
+        {
+          "id": "yLH9HFNd8bpZjF2At",
+          "username": "gochujang",
+          "name": "pdf-text-extractor",
+          "title": "PDF to Text Extractor - PDF Parser, PDF to Markdown & OCR",
+          "totalUsers": 363,
+          "pricingModel": "PAY_PER_EVENT"
+        },
+        {
+          "id": "Xx5M7NZa3WoiFsJdb",
+          "username": "deepmine",
+          "name": "website-content-crawler",
+          "title": "Website Content Crawler to Markdown for AI & LLMs",
+          "totalUsers": 11,
+          "pricingModel": "PAY_PER_EVENT"
+        },
+        {
+          "id": "mcEe8hYB3rtIGmTkb",
+          "username": "emttn",
+          "name": "frameskim",
+          "title": "YouTube Video Frame Extractor: Frames for AI Agents",
+          "totalUsers": 133,
+          "pricingModel": "PAY_PER_EVENT"
+        }
+      ]
+    },
+    {
+      "keyword": "mcp",
+      "scannedAt": "2026-12-30T02:01:18.975Z",
+      "totalActors": 100,
+      "sampledActors": 100,
+      "topActorUsers": 797,
+      "medianUsers": 20,
+      "ppeSharePct": 94,
+      "opportunityGapScore": 53.5,
+      "topActors": [
+        {
+          "id": "QSfNn2wwDEBa69WGO",
+          "username": "khadinakbar",
+          "name": "google-jobs-scraper",
+          "title": "Google Jobs Scraper — Salary, Apply Links & MCP-Ready",
+          "totalUsers": 652,
+          "pricingModel": "PAY_PER_EVENT"
+        },
+        {
+          "id": "OS9xgGMTqfof7z05J",
+          "username": "mrbridge",
+          "name": "espn-mcp-server",
+          "title": "ESPN MCP Server: live scores and sports API",
+          "totalUsers": 362,
+          "pricingModel": "PAY_PER_EVENT"
+        },
+        {
+          "id": "LyXcAGTiFNWjgv4bP",
+          "username": "smacient",
+          "name": "google-keyword-planner-mcp",
+          "title": "Google Keyword Planner MCP",
+          "totalUsers": 797,
+          "pricingModel": "PAY_PER_EVENT"
+        },
+        {
+          "id": "F4h1rvic42HAnh7fY",
+          "username": "whitewalk",
+          "name": "ffmpeg-cloud-mcp",
+          "title": "Ffmpeg Cloud Mcp",
+          "totalUsers": 154,
+          "pricingModel": "PAY_PER_EVENT"
+        },
+        {
+          "id": "8e9SMJ7r9mCU6QG5i",
+          "username": "themineworks",
+          "name": "india-jobs-mcp",
+          "title": "India Jobs MCP | 14 Tools: Naukri, LinkedIn, 9 Boards",
+          "totalUsers": 286,
+          "pricingModel": "PAY_PER_EVENT"
+        }
+      ]
+    },
+    {
+      "keyword": "sitemap",
+      "scannedAt": "2026-12-30T02:01:19.419Z",
+      "totalActors": 100,
+      "sampledActors": 100,
+      "topActorUsers": 678,
+      "medianUsers": 2,
+      "ppeSharePct": 96,
+      "opportunityGapScore": 53.2,
+      "topActors": [
+        {
+          "id": "rGeTNESChDZ65EbYh",
+          "username": "apify",
+          "name": "sitemap-extractor",
+          "title": "Sitemap Extractor",
+          "totalUsers": 568,
+          "pricingModel": "PAY_PER_EVENT"
+        },
+        {
+          "id": "OpsTnTewUvSXXKcNq",
+          "username": "onescales",
+          "name": "sitemap-url-extractor",
+          "title": "Sitemap URL Extractor",
+          "totalUsers": 678,
+          "pricingModel": "PAY_PER_EVENT"
+        },
+        {
+          "id": "7E3JbrZwZsT8WLfCP",
+          "username": "pink_comic",
+          "name": "sitemap-url-extractor",
+          "title": "XML Sitemap Scraper & URL Extractor API - SEO Crawler",
+          "totalUsers": 31,
+          "pricingModel": "PAY_PER_EVENT"
+        },
+        {
+          "id": "IbdSbOhXIRfYOPMKq",
+          "username": "insight.solutions",
+          "name": "seo-page-audit",
+          "title": "SEO Audit Tool — Sitemap Crawl & On-Page Checker",
+          "totalUsers": 14,
+          "pricingModel": "PAY_PER_EVENT"
+        },
+        {
+          "id": "HVZhEd51Qxs0TAw6F",
+          "username": "thescrapelab",
+          "name": "sitemap-target-url-extractor",
+          "title": "Sitemap URL Finder",
+          "totalUsers": 15,
+          "pricingModel": "PAY_PER_EVENT"
+        }
+      ]
+    },
+    {
+      "keyword": "tech stack",
+      "scannedAt": "2026-12-30T02:01:20.248Z",
+      "totalActors": 100,
+      "sampledActors": 100,
+      "topActorUsers": 1517,
+      "medianUsers": 46,
+      "ppeSharePct": 96,
+      "opportunityGapScore": 56.4,
+      "topActors": [
+        {
+          "id": "8MRM7VypsdT5ujejY",
+          "username": "magicfingers",
+          "name": "techstack-detector",
+          "title": "Tech Stack Detector: Website CMS, Analytics, Hosting Lookup",
+          "totalUsers": 439,
+          "pricingModel": "PAY_PER_EVENT"
+        },
+        {
+          "id": "DkbiQT5PwbxZsj57F",
+          "username": "zaver.api",
+          "name": "shopify-store-finder",
+          "title": "Shopify Store Leads Scraper - Emails, Revenue & Tech Stack",
+          "totalUsers": 262,
+          "pricingModel": "PAY_PER_EVENT"
+        },
+        {
+          "id": "BBX2Pjax6ghxvPBqV",
+          "username": "trakk",
+          "name": "similarweb-scraper",
+          "title": "Similarweb Scraper · Website & AI Traffic",
+          "totalUsers": 1219,
+          "pricingModel": "PAY_PER_EVENT"
+        },
+        {
+          "id": "VpqBtemar2f9vif60",
+          "username": "automation-lab",
+          "name": "tech-stack-detector",
+          "title": "Tech Stack Detector – Website Technology Lookup",
+          "totalUsers": 499,
+          "pricingModel": "PAY_PER_EVENT"
+        },
+        {
+          "id": "GgG3Xran5X3zZxpRZ",
+          "username": "apivault_labs",
+          "name": "tech-stack-lookup",
+          "title": "BuiltWith Alternative — Tech Stack, Emails & Phones API",
+          "totalUsers": 119,
+          "pricingModel": "PAY_PER_EVENT"
+        }
+      ]
+    },
+    {
+      "keyword": "b2b leads",
+      "scannedAt": "2026-12-30T02:01:21.900Z",
+      "totalActors": 100,
+      "sampledActors": 100,
+      "topActorUsers": 26380,
+      "medianUsers": 38,
+      "ppeSharePct": 100,
+      "opportunityGapScore": 68.1,
+      "topActors": [
+        {
+          "id": "gZivd9twvcH2kwNQ3",
+          "username": "b2bsearch",
+          "name": "b2b-leads-finder",
+          "title": "B2B Leads Finder & Scraper — Emails, Phones, Apollo Alternative",
+          "totalUsers": 4672,
+          "pricingModel": "PAY_PER_EVENT"
+        },
+        {
+          "id": "JA1e5BXb174wKCiqj",
+          "username": "olympus",
+          "name": "b2b-leads-finder",
+          "title": "B2B 🟢 Leads Finder [NO COOKIES] - like apollo, linkedIn",
+          "totalUsers": 6045,
+          "pricingModel": "PAY_PER_EVENT"
+        },
+        {
+          "id": "eY5rI8N4dDhAVyxlq",
+          "username": "pipelinelabs",
+          "name": "leads-finder-with-emails-apollo-lusha-zoominfo",
+          "title": "🎉 Leads Finder ✅ $1.50/1k with Emails ✅ Apollo Alternative",
+          "totalUsers": 9222,
+          "pricingModel": "PAY_PER_EVENT"
+        },
+        {
+          "id": "GlxYrQp6f3YAzH2W2",
+          "username": "peakydev",
+          "name": "leads-scraper",
+          "title": "Email & Phone Finder ✅ LinkedIn | b2b | leads | Apollo",
+          "totalUsers": 4461,
+          "pricingModel": "PAY_PER_EVENT"
+        },
+        {
+          "id": "heLL6fUofdPgRXZie",
+          "username": "microworlds",
+          "name": "leads-finder",
+          "title": "🍏 Leads Finder - Email 📧 + Mobile Number 📞​",
+          "totalUsers": 26380,
+          "pricingModel": "PAY_PER_EVENT"
+        }
+      ]
+    },
+    {
+      "keyword": "ai agent",
+      "scannedAt": "2026-12-30T02:01:23.276Z",
+      "totalActors": 100,
+      "sampledActors": 100,
+      "topActorUsers": 255638,
+      "medianUsers": 32,
+      "ppeSharePct": 96,
+      "opportunityGapScore": 72.7,
+      "topActors": [
+        {
+          "id": "DfdUgh7nBLKe78irv",
+          "username": "johnvc",
+          "name": "google-events-api---access-google-events-data",
+          "title": "Google Events | Scrape Google Events for AI Agents",
+          "totalUsers": 411,
+          "pricingModel": "PAY_PER_EVENT"
+        },
+        {
+          "id": "mcEe8hYB3rtIGmTkb",
+          "username": "emttn",
+          "name": "frameskim",
+          "title": "YouTube Video Frame Extractor: Frames for AI Agents",
+          "totalUsers": 133,
+          "pricingModel": "PAY_PER_EVENT"
+        },
+        {
+          "id": "tmuNyzfxRHQgNSM4J",
+          "username": "makework36",
+          "name": "airbnb-mcp-server",
+          "title": "Airbnb MCP Server — Claude, Cursor & AI Agents",
+          "totalUsers": 120,
+          "pricingModel": "PAY_PER_EVENT"
+        },
+        {
+          "id": "COLS69gmBwRn4mTzD",
+          "username": "makework36",
+          "name": "skyscanner-mcp-server",
+          "title": "Skyscanner MCP Server — Claude, Cursor & AI Agents",
+          "totalUsers": 106,
+          "pricingModel": "PAY_PER_EVENT"
+        },
+        {
+          "id": "BbMAA26fIKV7U5g4v",
+          "username": "themineworks",
+          "name": "foundit-jobs-scraper",
+          "title": "Foundit Monster India Jobs | 20 Fields, Monitor Mode",
+          "totalUsers": 1166,
+          "pricingModel": "PAY_PER_EVENT"
+        }
+      ]
+    },
+    {
+      "keyword": "contact scraper",
+      "scannedAt": "2026-12-30T02:01:23.809Z",
+      "totalActors": 100,
+      "sampledActors": 100,
+      "topActorUsers": 97395,
+      "medianUsers": 65,
+      "ppeSharePct": 99,
+      "opportunityGapScore": 73.1,
+      "topActors": [
+        {
+          "id": "zlwDmlOpbBnMkEbwR",
+          "username": "automation-lab",
+          "name": "website-contact-finder",
+          "title": "Website Contact Finder: Email Extractor & Contact Details",
+          "totalUsers": 1972,
+          "pricingModel": "PAY_PER_EVENT"
+        },
+        {
+          "id": "QnWnq6V7jPAkZqHR9",
+          "username": "solidscrape",
+          "name": "contact-details-scraper",
+          "title": "Contact Details Scraper - Email Extractor, Phones & Socials",
+          "totalUsers": 277,
+          "pricingModel": "PAY_PER_EVENT"
+        },
+        {
+          "id": "8CUaIL6Ck8d7gDbck",
+          "username": "betterdevsscrape",
+          "name": "contact-details-extractor",
+          "title": "Website Contact Extractor",
+          "totalUsers": 850,
+          "pricingModel": "PAY_PER_EVENT"
+        },
+        {
+          "id": "fs0NhwYl6KagsIiDD",
+          "username": "haketa",
+          "name": "youtube-contact-scraper",
+          "title": "YouTube Channel Contact Scraper — Email, Website & Socials",
+          "totalUsers": 760,
+          "pricingModel": "PAY_PER_EVENT"
+        },
+        {
+          "id": "KB6quM40ipd2mXppx",
+          "username": "sandy_yclept",
+          "name": "website-contact-email-scraper",
+          "title": "Website Contact Details Scraper: Email Extractor, Phone Numbers",
+          "totalUsers": 233,
+          "pricingModel": "PAY_PER_EVENT"
+        }
+      ]
+    },
+    {
+      "keyword": "company enrichment",
+      "scannedAt": "2026-12-30T02:01:24.338Z",
+      "totalActors": 100,
+      "sampledActors": 100,
+      "topActorUsers": 10542,
+      "medianUsers": 16,
+      "ppeSharePct": 99,
+      "opportunityGapScore": 64.4,
+      "topActors": [
+        {
+          "id": "B9o2Xps4FDUNlfGbe",
+          "username": "vhsgreed",
+          "name": "allabolag-fresh-details",
+          "title": "Allabolag.se Company Data Scraper",
+          "totalUsers": 410,
+          "pricingModel": "PAY_PER_EVENT"
+        },
+        {
+          "id": "JJV4kSX9kUgVTbMgD",
+          "username": "b2bsearch",
+          "name": "domain-to-company",
+          "title": "Company Enrichment by Domain — LinkedIn Company, Size & Funding",
+          "totalUsers": 162,
+          "pricingModel": "PAY_PER_EVENT"
+        },
+        {
+          "id": "QMEJxddiT1egHN3lr",
+          "username": "foxlabs",
+          "name": "company-enrichment",
+          "title": "Company Data Enrichment — Firmographics, Revenue & HQ",
+          "totalUsers": 475,
+          "pricingModel": "PAY_PER_EVENT"
+        },
+        {
+          "id": "u4XY17ykVgWgt2Wv2",
+          "username": "johnvc",
+          "name": "crunchbase-company-api",
+          "title": "Crunchbase Company API | Funding, Investors & Firmographics",
+          "totalUsers": 330,
+          "pricingModel": "PAY_PER_EVENT"
+        },
+        {
+          "id": "A2kXKBteDaITbXxSE",
+          "username": "memo23",
+          "name": "crunchbase-scraper",
+          "title": "Crunchbase Scraper — Companies, Funding Rounds & Investors",
+          "totalUsers": 892,
+          "pricingModel": "PAY_PER_EVENT"
+        }
+      ]
+    },
+    {
+      "keyword": "shopify scraper",
+      "scannedAt": "2026-12-30T02:01:25.534Z",
+      "totalActors": 100,
+      "sampledActors": 100,
+      "topActorUsers": 2830,
+      "medianUsers": 2,
+      "ppeSharePct": 100,
+      "opportunityGapScore": 59.4,
+      "topActors": [
+        {
+          "id": "Us2dCgQWZ0A8L9prQ",
+          "username": "autofacts",
+          "name": "shopify",
+          "title": "Shopify Scraper - Shopify Products, Variants & Inventory",
+          "totalUsers": 2830,
+          "pricingModel": "PAY_PER_EVENT"
+        },
+        {
+          "id": "fYMvzopU6s9cDsADV",
+          "username": "flash_scraper",
+          "name": "shopify-store-scraper",
+          "title": "Shopify Scraper",
+          "totalUsers": 20,
+          "pricingModel": "PAY_PER_EVENT"
+        },
+        {
+          "id": "phFg3EF6t2dIQjD1E",
+          "username": "dami_studio",
+          "name": "shopify-products-scraper",
+          "title": "Shopify Scraper",
+          "totalUsers": 19,
+          "pricingModel": "PAY_PER_EVENT"
+        },
+        {
+          "id": "B5ubxNzGPdEoadsDW",
+          "username": "automation-lab",
+          "name": "shopify-scraper",
+          "title": "Shopify Scraper - Products, Prices, Stock & Reviews",
+          "totalUsers": 120,
+          "pricingModel": "PAY_PER_EVENT"
+        },
+        {
+          "id": "S9dgazSY1zJMPlWeK",
+          "username": "snow_leo_data",
+          "name": "shopify-inventory-scraper",
+          "title": "Shopify Scraper - Shopify Products, Stock, Inventory & Prices",
+          "totalUsers": 17,
+          "pricingModel": "PAY_PER_EVENT"
+        }
+      ]
+    },
+    {
+      "keyword": "woocommerce",
+      "scannedAt": "2026-12-30T02:01:26.312Z",
+      "totalActors": 100,
+      "sampledActors": 100,
+      "topActorUsers": 17656,
+      "medianUsers": 2,
+      "ppeSharePct": 100,
+      "opportunityGapScore": 66.6,
+      "topActors": [
+        {
+          "id": "GpKyI6m8POocCPldB",
+          "username": "pnda",
+          "name": "shopify-woocommerce-stores",
+          "title": "WooCommerce & Shopify Stores List: Ecommerce Store Leads",
+          "totalUsers": 907,
+          "pricingModel": "PAY_PER_EVENT"
+        },
+        {
+          "id": "2APbAvDfNDOWXbkWf",
+          "username": "apify",
+          "name": "e-commerce-scraping-tool",
+          "title": "E-commerce Scraping Tool",
+          "totalUsers": 17656,
+          "pricingModel": "PAY_PER_EVENT"
+        },
+        {
+          "id": "UOExDmV9eIqnsQWey",
+          "username": "trovevault",
+          "name": "woocommerce-products-scraper",
+          "title": "WooCommerce Products Scraper",
+          "totalUsers": 210,
+          "pricingModel": "PAY_PER_EVENT"
+        },
+        {
+          "id": "JjVNd8FSIOhZl5MZh",
+          "username": "memo23",
+          "name": "shopify-store-leads-scraper",
+          "title": "Shopify Store Leads Scraper — WooCommerce, Emails & Phones",
+          "totalUsers": 68,
+          "pricingModel": "PAY_PER_EVENT"
+        },
+        {
+          "id": "ZAycvonMMWDpyBVss",
+          "username": "ecommerce_leads",
+          "name": "store-leads-14m-e-commerce-leads",
+          "title": "Store Leads (14M E-Commerce Leads)",
+          "totalUsers": 1783,
+          "pricingModel": "PAY_PER_EVENT"
+        }
+      ]
+    },
+    {
+      "keyword": "greenhouse jobs",
+      "scannedAt": "2026-12-30T02:01:26.858Z",
+      "totalActors": 100,
+      "sampledActors": 100,
+      "topActorUsers": 1459,
+      "medianUsers": 3,
+      "ppeSharePct": 100,
+      "opportunityGapScore": 56.8,
+      "topActors": [
+        {
+          "id": "FymeLAffo7UYLWagM",
+          "username": "fantastic-jobs",
+          "name": "greenhouse-jobs-api",
+          "title": "Greenhouse Jobs API",
+          "totalUsers": 1178,
+          "pricingModel": "PAY_PER_EVENT"
+        },
+        {
+          "id": "22ATXKfeMjKicMeL8",
+          "username": "jobo.world",
+          "name": "greenhouse-jobs-scraper-api",
+          "title": "Greenhouse Jobs Scraper & API",
+          "totalUsers": 502,
+          "pricingModel": "PAY_PER_EVENT"
+        },
+        {
+          "id": "Y4igRjhnGf7nVeCOJ",
+          "username": "automation-lab",
+          "name": "greenhouse-jobs-scraper",
+          "title": "Greenhouse Jobs Scraper — Salaries & Descriptions",
+          "totalUsers": 262,
+          "pricingModel": "PAY_PER_EVENT"
+        },
+        {
+          "id": "sygWmfahCDoIMWpbU",
+          "username": "yugenox",
+          "name": "ats-jobs-search",
+          "title": "Greenhouse, Lever & Ashby Jobs Scraper — Salaries, No Login",
+          "totalUsers": 593,
+          "pricingModel": "PAY_PER_EVENT"
+        },
+        {
+          "id": "5tGfM8n7TcEZwmwaP",
+          "username": "factpipe",
+          "name": "ats-jobs-feed",
+          "title": "Career Site Jobs API — Workday, Greenhouse, Lever & Ashby",
+          "totalUsers": 495,
+          "pricingModel": "PAY_PER_EVENT"
+        }
+      ]
+    },
+    {
+      "keyword": "broken link checker",
+      "scannedAt": "2026-12-30T02:01:27.409Z",
+      "totalActors": 100,
+      "sampledActors": 100,
+      "topActorUsers": 1826,
+      "medianUsers": 2,
+      "ppeSharePct": 96,
+      "opportunityGapScore": 57.1,
+      "topActors": [
+        {
+          "id": "1IMxvNt7pl0oasDEs",
+          "username": "automation-lab",
+          "name": "bulk-url-status-checker",
+          "title": "Bulk URL Status Checker: HTTP Codes, Redirects, Broken Links",
+          "totalUsers": 266,
+          "pricingModel": "PAY_PER_EVENT"
+        },
+        {
+          "id": "a2yeVoO8SdJgVEgbK",
+          "username": "khadinakbar",
+          "name": "broken-link-checker",
+          "title": "Broken Link Checker — Find 404s, Dead Links & Redirect Issues",
+          "totalUsers": 191,
+          "pricingModel": "PAY_PER_EVENT"
+        },
+        {
+          "id": "adChbDKvWk8tEFEQe",
+          "username": "logiover",
+          "name": "bulk-url-status-checker",
+          "title": "Bulk URL Status Checker – Broken Link & Redirect Audit",
+          "totalUsers": 631,
+          "pricingModel": "PAY_PER_EVENT"
+        },
+        {
+          "id": "3IbATLWWJ3BcLQTLU",
+          "username": "parseforge",
+          "name": "broken-link-checker",
+          "title": "Broken Link Checker",
+          "totalUsers": 100,
+          "pricingModel": "PAY_PER_EVENT"
+        },
+        {
+          "id": "683tZrEHasi4dhvNZ",
+          "username": "teddythebuilder",
+          "name": "website-seo-audit",
+          "title": "Website SEO Audit Crawler & Broken Link Checker",
+          "totalUsers": 9,
+          "pricingModel": "PAY_PER_EVENT"
+        }
+      ]
+    },
+    {
+      "keyword": "ssl checker",
+      "scannedAt": "2026-12-30T02:01:27.960Z",
+      "totalActors": 100,
+      "sampledActors": 100,
+      "topActorUsers": 7938,
+      "medianUsers": 124,
+      "ppeSharePct": 98,
+      "opportunityGapScore": 63.1,
+      "topActors": [
+        {
+          "id": "1IMxvNt7pl0oasDEs",
+          "username": "automation-lab",
+          "name": "bulk-url-status-checker",
+          "title": "Bulk URL Status Checker: HTTP Codes, Redirects, Broken Links",
+          "totalUsers": 266,
+          "pricingModel": "PAY_PER_EVENT"
+        },
+        {
+          "id": "yyv4fJ2VjIdfzaZvh",
+          "username": "jungle_synthesizer",
+          "name": "ssl-security-headers-checker",
+          "title": "Security Headers & SSL Checker, URL Status & Redirect Checker",
+          "totalUsers": 10,
+          "pricingModel": "PAY_PER_EVENT"
+        },
+        {
+          "id": "a2yeVoO8SdJgVEgbK",
+          "username": "khadinakbar",
+          "name": "broken-link-checker",
+          "title": "Broken Link Checker — Find 404s, Dead Links & Redirect Issues",
+          "totalUsers": 191,
+          "pricingModel": "PAY_PER_EVENT"
+        },
+        {
+          "id": "nsaeGoDbffpk5lmdc",
+          "username": "omkar-cloud",
+          "name": "moz-domain-authority-checker",
+          "title": "🚀 Moz DA Checker · Domain Authority Checker · 5,000 Free/Month",
+          "totalUsers": 817,
+          "pricingModel": "PAY_PER_EVENT"
+        },
+        {
+          "id": "n4DH6fL7RqbgyJjEq",
+          "username": "pnda",
+          "name": "email-verifier",
+          "title": "Email Verifier & Checker - Bulk Verify Email Addresses",
+          "totalUsers": 683,
+          "pricingModel": "PAY_PER_EVENT"
+        }
+      ]
+    }
+  ]
+}

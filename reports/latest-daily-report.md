@@ -1,25 +1,25 @@
-# Daily Market & Revenue Report — 2026-12-29
+# Daily Market & Revenue Report — 2026-12-30
 
-- **Snapshot Date**: `2026-12-29`
-- **Generated At**: `2026-12-29T16:01:51.909Z`
+- **Snapshot Date**: `2026-12-30`
+- **Generated At**: `2026-12-30T02:01:28.572Z`
 - **Tracked Keywords**: llms, mcp, sitemap, tech stack, b2b leads, ai agent, contact scraper, company enrichment, shopify scraper, woocommerce, greenhouse jobs, broken link checker, ssl checker
 
 ## 1. Apify Store Gap & Keyword Velocity
 
 | Keyword | Gap Score | Gap Delta | Top Users | Velocity | Momentum | Boost |
 | :--- | ---: | ---: | ---: | ---: | :--- | ---: |
-| llms | 72.9 | +0.2 | 255638 | 3895/day | ACCELERATING | 6.15 |
-| ai agent | 72.7 | -0.3 | 255638 | 3895/day | ACCELERATING | 5.78 |
-| contact scraper | 73.1 | +0 | 97395 | 87/day | ACCELERATING | 3.48 |
-| b2b leads | 68.1 | +0 | 26380 | 23/day | ACCELERATING | 0.92 |
-| woocommerce | 66.6 | +0.1 | 17656 | 35/day | ACCELERATING | 1.48 |
-| ssl checker | 63.1 | -0.2 | 7938 | 61/day | ACCELERATING | 2.29 |
-| company enrichment | 64.4 | +0 | 10542 | 1/day | STABLE | 0.04 |
-| broken link checker | 57.1 | +0.3 | 1826 | 120/day | ACCELERATING | 5.02 |
-| shopify scraper | 59.4 | +0 | 2830 | 16/day | ACCELERATING | 0.64 |
-| greenhouse jobs | 56.8 | +0.1 | 1459 | 0/day | STABLE | 0.08 |
-| tech stack | 56.2 | -0.2 | 1517 | 0/day | STABLE | -0.15 |
-| mcp | 53.5 | +0 | 797 | 1/day | STABLE | 0.04 |
+| contact scraper | 73.1 | +0 | 97395 | 0/day | STABLE | 0 |
+| ai agent | 72.7 | +0 | 255638 | 0/day | STABLE | 0 |
+| llms | 72.7 | -0.2 | 255638 | 0/day | STABLE | -0.15 |
+| b2b leads | 68.1 | +0 | 26380 | 0/day | STABLE | 0 |
+| woocommerce | 66.6 | +0 | 17656 | 0/day | STABLE | 0 |
+| company enrichment | 64.4 | +0 | 10542 | 0/day | STABLE | 0 |
+| ssl checker | 63.1 | +0 | 7938 | 0/day | STABLE | 0 |
+| shopify scraper | 59.4 | +0 | 2830 | 0/day | STABLE | 0 |
+| broken link checker | 57.1 | +0 | 1826 | 0/day | STABLE | 0 |
+| greenhouse jobs | 56.8 | +0 | 1459 | 0/day | STABLE | 0 |
+| tech stack | 56.4 | +0.2 | 1517 | 0/day | STABLE | 0.15 |
+| mcp | 53.5 | +0 | 797 | 0/day | STABLE | 0 |
 | sitemap | 53.2 | +0 | 678 | 0/day | STABLE | 0 |
 
 ## 2. Monte Carlo Sensitivity (P10 / P50 / P90)
@@ -73,7 +73,7 @@
 | :--- | :--- | :--- | :--- | ---: | ---: | ---: | ---: | :--- | :--- |
 | maroon_jumpstart/apify-mcp-site-intel | YES | YES | PAY_PER_EVENT | 4 | 0 / 0 / 1 | 2 | 0 | - | - |
 | maroon_jumpstart/apify-b2b-contact-enricher | YES | YES | PAY_PER_EVENT | 3 | 0 / 0 / 1 | 2 | 0 | - | - |
-| maroon_jumpstart/apify-shopify-woo-scraper | YES | YES | PAY_PER_EVENT | 2 | 0 / 0 / 1 | 1 | 0 | - | - |
+| maroon_jumpstart/apify-shopify-woo-scraper | YES | YES | PAY_PER_EVENT | 3 | 0 / 0 / 1 | 2 | 0 | - | - |
 | maroon_jumpstart/apify-ats-jobs-scraper | YES | YES | PAY_PER_EVENT | 2 | 0 / 0 / 1 | 1 | 0 | - | - |
 | maroon_jumpstart/apify-ssl-broken-link-auditor | YES | YES | PAY_PER_EVENT | 2 | 0 / 0 / 1 | 2 | 0 | - | - |
 
@@ -81,13 +81,11 @@
 
 | URL | OK | Status | Latency (ms) | Error |
 | :--- | :--- | ---: | ---: | :--- |
-| https://giangj.github.io/ai-stack-calc-web/ | YES | 200 | 495 | - |
-| https://giangj.github.io/ai-stack-calc-web/llms.txt | YES | 200 | 545 | - |
-| https://giangj.github.io/ai-stack-calc-web/robots.txt | YES | 200 | 544 | - |
-| https://giangj.github.io/ai-stack-calc-web/sitemap.xml | YES | 200 | 545 | - |
+| https://giangj.github.io/ai-stack-calc-web/ | YES | 200 | 609 | - |
+| https://giangj.github.io/ai-stack-calc-web/llms.txt | YES | 200 | 517 | - |
+| https://giangj.github.io/ai-stack-calc-web/robots.txt | YES | 200 | 608 | - |
+| https://giangj.github.io/ai-stack-calc-web/sitemap.xml | YES | 200 | 525 | - |
 
 ## 6. Automated Algorithm Upgrade Proposals
 
-| Priority | Category | ID | Title | Evidence | Action | Target Repo |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| LOW | DATA_PIPELINE | data-pipeline-min-snapshots | Collect at least 3 daily snapshots before tuning weights | snapshotCount=2 (&lt; 3) | Keep daily-market-scan running until &gt;= 3 snapshots accumulate before tuning scoring weights. | revenue-engine-lab |
+No upgrade proposals triggered.
