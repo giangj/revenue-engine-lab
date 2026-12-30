@@ -1,6 +1,6 @@
 {
   "date": "2026-12-30",
-  "generatedAt": "2026-12-30T02:01:28.572Z",
+  "generatedAt": "2026-12-30T09:01:26.261Z",
   "keywords": [
     "llms",
     "mcp",
@@ -19,7 +19,7 @@
   "reports": [
     {
       "keyword": "llms",
-      "scannedAt": "2026-12-30T02:01:18.107Z",
+      "scannedAt": "2026-12-30T09:01:07.398Z",
       "totalActors": 100,
       "sampledActors": 100,
       "topActorUsers": 255638,
@@ -44,14 +44,6 @@
           "pricingModel": "PAY_PER_EVENT"
         },
         {
-          "id": "yLH9HFNd8bpZjF2At",
-          "username": "gochujang",
-          "name": "pdf-text-extractor",
-          "title": "PDF to Text Extractor - PDF Parser, PDF to Markdown & OCR",
-          "totalUsers": 363,
-          "pricingModel": "PAY_PER_EVENT"
-        },
-        {
           "id": "Xx5M7NZa3WoiFsJdb",
           "username": "deepmine",
           "name": "website-content-crawler",
@@ -66,12 +58,20 @@
           "title": "YouTube Video Frame Extractor: Frames for AI Agents",
           "totalUsers": 133,
           "pricingModel": "PAY_PER_EVENT"
+        },
+        {
+          "id": "SpCYfVSDQ785Ewyhc",
+          "username": "quaking_pail",
+          "name": "ai-website-content-markdown-scraper",
+          "title": "Website to Markdown for LLMs & RAG – $3/1K Pages",
+          "totalUsers": 948,
+          "pricingModel": "PAY_PER_EVENT"
         }
       ]
     },
     {
       "keyword": "mcp",
-      "scannedAt": "2026-12-30T02:01:18.975Z",
+      "scannedAt": "2026-12-30T09:01:10.853Z",
       "totalActors": 100,
       "sampledActors": 100,
       "topActorUsers": 797,
@@ -123,7 +123,7 @@
     },
     {
       "keyword": "sitemap",
-      "scannedAt": "2026-12-30T02:01:19.419Z",
+      "scannedAt": "2026-12-30T09:01:12.152Z",
       "totalActors": 100,
       "sampledActors": 100,
       "topActorUsers": 678,
@@ -175,7 +175,7 @@
     },
     {
       "keyword": "tech stack",
-      "scannedAt": "2026-12-30T02:01:20.248Z",
+      "scannedAt": "2026-12-30T09:01:12.959Z",
       "totalActors": 100,
       "sampledActors": 100,
       "topActorUsers": 1517,
@@ -204,7 +204,7 @@
           "username": "trakk",
           "name": "similarweb-scraper",
           "title": "Similarweb Scraper · Website & AI Traffic",
-          "totalUsers": 1219,
+          "totalUsers": 1218,
           "pricingModel": "PAY_PER_EVENT"
         },
         {
@@ -227,7 +227,7 @@
     },
     {
       "keyword": "b2b leads",
-      "scannedAt": "2026-12-30T02:01:21.900Z",
+      "scannedAt": "2026-12-30T09:01:14.505Z",
       "totalActors": 100,
       "sampledActors": 100,
       "topActorUsers": 26380,
@@ -279,7 +279,7 @@
     },
     {
       "keyword": "ai agent",
-      "scannedAt": "2026-12-30T02:01:23.276Z",
+      "scannedAt": "2026-12-30T09:01:15.834Z",
       "totalActors": 100,
       "sampledActors": 100,
       "topActorUsers": 255638,
@@ -331,11 +331,11 @@
     },
     {
       "keyword": "contact scraper",
-      "scannedAt": "2026-12-30T02:01:23.809Z",
+      "scannedAt": "2026-12-30T09:01:17.452Z",
       "totalActors": 100,
       "sampledActors": 100,
       "topActorUsers": 97395,
-      "medianUsers": 65,
+      "medianUsers": 73,
       "ppeSharePct": 99,
       "opportunityGapScore": 73.1,
       "topActors": [
@@ -372,18 +372,18 @@
           "pricingModel": "PAY_PER_EVENT"
         },
         {
-          "id": "KB6quM40ipd2mXppx",
-          "username": "sandy_yclept",
-          "name": "website-contact-email-scraper",
-          "title": "Website Contact Details Scraper: Email Extractor, Phone Numbers",
-          "totalUsers": 233,
+          "id": "wjAdCT0yKBKYg70Bo",
+          "username": "emastra",
+          "name": "website-contact-scraper",
+          "title": "Website Contact Scraper – Emails, Phones & Socials",
+          "totalUsers": 1258,
           "pricingModel": "PAY_PER_EVENT"
         }
       ]
     },
     {
       "keyword": "company enrichment",
-      "scannedAt": "2026-12-30T02:01:24.338Z",
+      "scannedAt": "2026-12-30T09:01:19.079Z",
       "totalActors": 100,
       "sampledActors": 100,
       "topActorUsers": 10542,
@@ -435,10 +435,10 @@
     },
     {
       "keyword": "shopify scraper",
-      "scannedAt": "2026-12-30T02:01:25.534Z",
+      "scannedAt": "2026-12-30T09:01:20.406Z",
       "totalActors": 100,
       "sampledActors": 100,
-      "topActorUsers": 2830,
+      "topActorUsers": 2836,
       "medianUsers": 2,
       "ppeSharePct": 100,
       "opportunityGapScore": 59.4,
@@ -448,7 +448,7 @@
           "username": "autofacts",
           "name": "shopify",
           "title": "Shopify Scraper - Shopify Products, Variants & Inventory",
-          "totalUsers": 2830,
+          "totalUsers": 2836,
           "pricingModel": "PAY_PER_EVENT"
         },
         {
@@ -487,7 +487,7 @@
     },
     {
       "keyword": "woocommerce",
-      "scannedAt": "2026-12-30T02:01:26.312Z",
+      "scannedAt": "2026-12-30T09:01:21.530Z",
       "totalActors": 100,
       "sampledActors": 100,
       "topActorUsers": 17656,
@@ -539,7 +539,7 @@
     },
     {
       "keyword": "greenhouse jobs",
-      "scannedAt": "2026-12-30T02:01:26.858Z",
+      "scannedAt": "2026-12-30T09:01:22.769Z",
       "totalActors": 100,
       "sampledActors": 100,
       "topActorUsers": 1459,
@@ -591,7 +591,7 @@
     },
     {
       "keyword": "broken link checker",
-      "scannedAt": "2026-12-30T02:01:27.409Z",
+      "scannedAt": "2026-12-30T09:01:24.352Z",
       "totalActors": 100,
       "sampledActors": 100,
       "topActorUsers": 1826,
@@ -643,11 +643,11 @@
     },
     {
       "keyword": "ssl checker",
-      "scannedAt": "2026-12-30T02:01:27.960Z",
+      "scannedAt": "2026-12-30T09:01:25.665Z",
       "totalActors": 100,
       "sampledActors": 100,
       "topActorUsers": 7938,
-      "medianUsers": 124,
+      "medianUsers": 127,
       "ppeSharePct": 98,
       "opportunityGapScore": 63.1,
       "topActors": [

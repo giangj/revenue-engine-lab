@@ -1,7 +1,7 @@
 # Daily Market & Revenue Report — 2026-12-30
 
 - **Snapshot Date**: `2026-12-30`
-- **Generated At**: `2026-12-30T02:01:28.572Z`
+- **Generated At**: `2026-12-30T09:01:26.261Z`
 - **Tracked Keywords**: llms, mcp, sitemap, tech stack, b2b leads, ai agent, contact scraper, company enrichment, shopify scraper, woocommerce, greenhouse jobs, broken link checker, ssl checker
 
 ## 1. Apify Store Gap & Keyword Velocity
@@ -15,7 +15,7 @@
 | woocommerce | 66.6 | +0 | 17656 | 0/day | STABLE | 0 |
 | company enrichment | 64.4 | +0 | 10542 | 0/day | STABLE | 0 |
 | ssl checker | 63.1 | +0 | 7938 | 0/day | STABLE | 0 |
-| shopify scraper | 59.4 | +0 | 2830 | 0/day | STABLE | 0 |
+| shopify scraper | 59.4 | +0 | 2836 | 6/day | ACCELERATING | 0.5 |
 | broken link checker | 57.1 | +0 | 1826 | 0/day | STABLE | 0 |
 | greenhouse jobs | 56.8 | +0 | 1459 | 0/day | STABLE | 0 |
 | tech stack | 56.4 | +0.2 | 1517 | 0/day | STABLE | 0.15 |
@@ -74,17 +74,17 @@
 | maroon_jumpstart/apify-mcp-site-intel | YES | YES | PAY_PER_EVENT | 4 | 0 / 0 / 1 | 2 | 0 | - | - |
 | maroon_jumpstart/apify-b2b-contact-enricher | YES | YES | PAY_PER_EVENT | 3 | 0 / 0 / 1 | 2 | 0 | - | - |
 | maroon_jumpstart/apify-shopify-woo-scraper | YES | YES | PAY_PER_EVENT | 3 | 0 / 0 / 1 | 2 | 0 | - | - |
-| maroon_jumpstart/apify-ats-jobs-scraper | YES | YES | PAY_PER_EVENT | 2 | 0 / 0 / 1 | 1 | 0 | - | - |
-| maroon_jumpstart/apify-ssl-broken-link-auditor | YES | YES | PAY_PER_EVENT | 2 | 0 / 0 / 1 | 2 | 0 | - | - |
+| maroon_jumpstart/apify-ats-jobs-scraper | YES | YES | PAY_PER_EVENT | 3 | 0 / 0 / 1 | 2 | 0 | - | - |
+| maroon_jumpstart/apify-ssl-broken-link-auditor | YES | YES | PAY_PER_EVENT | 3 | 0 / 0 / 1 | 3 | 0 | - | - |
 
 ### Web Products
 
 | URL | OK | Status | Latency (ms) | Error |
 | :--- | :--- | ---: | ---: | :--- |
-| https://giangj.github.io/ai-stack-calc-web/ | YES | 200 | 609 | - |
-| https://giangj.github.io/ai-stack-calc-web/llms.txt | YES | 200 | 517 | - |
-| https://giangj.github.io/ai-stack-calc-web/robots.txt | YES | 200 | 608 | - |
-| https://giangj.github.io/ai-stack-calc-web/sitemap.xml | YES | 200 | 525 | - |
+| https://giangj.github.io/ai-stack-calc-web/ | YES | 200 | 536 | - |
+| https://giangj.github.io/ai-stack-calc-web/llms.txt | YES | 200 | 591 | - |
+| https://giangj.github.io/ai-stack-calc-web/robots.txt | YES | 200 | 590 | - |
+| https://giangj.github.io/ai-stack-calc-web/sitemap.xml | YES | 200 | 588 | - |
 
 ## 6. Automated Algorithm Upgrade Proposals
 
