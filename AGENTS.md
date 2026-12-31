@@ -15,13 +15,13 @@
 4. **Optimize monetization & conversion** (replace placeholder affiliate URLs once verified links exist, add contextual CTAs matching user intent, tune PPE pricing only after real usage data accumulates).
 
 ## Full Autonomous Ship-to-Production Authority
-The owner has granted full standing authority to execute end-to-end across all 7 repos (`giangj/*`) and logged-in personal tools (GitHub CLI + Apify Console via `browsermcp-auth`).
+The owner has granted full standing authority to execute end-to-end across all 10 repos (`giangj/*`) and logged-in personal tools (GitHub CLI + Apify Console via `browsermcp-auth`).
 
 - **Ship to live production — NEVER leave green PRs unmerged waiting for manual approval.**
 - After `npm test`, `npm run build`, and GitHub CI pass:
   - Auto-merge PRs via `gh pr merge --squash --delete-branch` (or push verified changes to `main`), then run `git pull --rebase` on `main`.
   - Whenever any Apify Actor repo (`apify-*`) changes on `main`, immediately trigger **Build & start** on Apify Console via `browsermcp-auth` and verify the new build version via Apify public API (`https://api.apify.com/v2/acts/maroon_jumpstart~<slug>`).
-  - Whenever `ai-stack-calc-web` changes on `main`, verify `CI & Deploy GitHub Pages` succeeds and HTTP 200 on `/`, `/llms.txt`, `/robots.txt`, and `/sitemap.xml`.
+  - Whenever any web micro-tool (`ai-stack-calc-web`, `llms-robots-audit-web`, `shopify-ats-endpoint-web`, `b2b-domain-dns-web`) changes on `main`, verify `CI & Deploy GitHub Pages` succeeds and HTTP 200 on `/`, `/llms.txt`, `/robots.txt`, and `/sitemap.xml`.
 - **Only escalate to the user** when strictly blocked by hard boundaries: CAPTCHA/Turnstile, 2FA/login wall, KYC, T&C, or banking/payment flows.
 
 ## Self-Evolving Automation Loop

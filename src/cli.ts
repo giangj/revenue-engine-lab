@@ -38,6 +38,12 @@ const TRACKED_WEB_URLS = [
     'https://giangj.github.io/ai-stack-calc-web/llms.txt',
     'https://giangj.github.io/ai-stack-calc-web/robots.txt',
     'https://giangj.github.io/ai-stack-calc-web/sitemap.xml',
+    'https://giangj.github.io/llms-robots-audit-web/',
+    'https://giangj.github.io/llms-robots-audit-web/llms.txt',
+    'https://giangj.github.io/shopify-ats-endpoint-web/',
+    'https://giangj.github.io/shopify-ats-endpoint-web/llms.txt',
+    'https://giangj.github.io/b2b-domain-dns-web/',
+    'https://giangj.github.io/b2b-domain-dns-web/llms.txt',
 ];
 
 const BASELINE_PPE_INPUT: PpeOptimizerInput = {

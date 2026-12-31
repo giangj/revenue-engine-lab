@@ -69,7 +69,43 @@
     "cumulativeNetUsd": 0,
     "cumulativeOwnerHours": 1.5,
     "priorExpectedNetPerHourUsd": 18,
-    "notes": "LIVE on GitHub Pages: https://giangj.github.io/ai-stack-calc-web/ (links directly to live Apify Actor; PartnerStack affiliate links optional next step)."
+    "notes": "HUB live on GitHub Pages: https://giangj.github.io/ai-stack-calc-web/ (100% funneled to Apify ?fpr=x69q1l; cross-links 3 spoke micro-tools)."
+  },
+  {
+    "id": "llms-robots-audit-web",
+    "name": "llms.txt Generator & robots.txt AI Crawler Auditor (Micro-Tool)",
+    "category": "micro-tool-affiliate",
+    "repoUrl": "https://github.com/giangj/llms-robots-audit-web",
+    "status": "active",
+    "trials": 0,
+    "cumulativeNetUsd": 0,
+    "cumulativeOwnerHours": 0.3,
+    "priorExpectedNetPerHourUsd": 20,
+    "notes": "SPOKE #1 live on GitHub Pages: https://giangj.github.io/llms-robots-audit-web/ (funnels to apify-mcp-site-intel & apify-ssl-broken-link-auditor via ?fpr=x69q1l)."
+  },
+  {
+    "id": "shopify-ats-endpoint-web",
+    "name": "Shopify, WooCommerce & ATS Endpoint Inspector (Micro-Tool)",
+    "category": "micro-tool-affiliate",
+    "repoUrl": "https://github.com/giangj/shopify-ats-endpoint-web",
+    "status": "active",
+    "trials": 0,
+    "cumulativeNetUsd": 0,
+    "cumulativeOwnerHours": 0.3,
+    "priorExpectedNetPerHourUsd": 21,
+    "notes": "SPOKE #2 live on GitHub Pages: https://giangj.github.io/shopify-ats-endpoint-web/ (funnels to apify-shopify-woo-scraper & apify-ats-jobs-scraper via ?fpr=x69q1l)."
+  },
+  {
+    "id": "b2b-domain-dns-web",
+    "name": "B2B Domain Cleaner & Live MX/SPF/DMARC Inspector (Micro-Tool)",
+    "category": "micro-tool-affiliate",
+    "repoUrl": "https://github.com/giangj/b2b-domain-dns-web",
+    "status": "active",
+    "trials": 0,
+    "cumulativeNetUsd": 0,
+    "cumulativeOwnerHours": 0.3,
+    "priorExpectedNetPerHourUsd": 22,
+    "notes": "SPOKE #3 live on GitHub Pages: https://giangj.github.io/b2b-domain-dns-web/ (funnels to apify-b2b-contact-enricher & apify-mcp-site-intel via ?fpr=x69q1l)."
   },
   {
     "id": "legacy-thin-blog-test",
