@@ -51,9 +51,11 @@ Both scheduled automations (`C:\Users\anhgi\.gemini\config\sidecars\daily-revenu
   1. Direct VN bank transfer or Stripe Connect payout support without requiring Wise (skip programs like Make.com in-house affiliate until Wise exists).
   2. Eligibility requirements such as custom domain, traffic, or social channels (do **not** re-apply to n8n PartnerStack until those exist).
 
-## Approval-Only Interaction Contract
-- Execute the full delivery loop autonomously: research → code → test → build → commit/push → merge PR → verify CI/live production, plus logged-in browser actions.
-- Pause and ask the user **only** at mandatory human gates: CAPTCHA/Turnstile, 2FA/OAuth login walls, KYC identity checks, legal T&C checkboxes, banking/payment/Wise details, or explicit `/learn` proposal approval.
+## Zero-Touch Unattended Execution & Non-Blocking Gates
+- **Owner-Away Default:** Assume the owner is away from the computer during all scheduled cycles (`09:00 / 16:00 / 23:00` GMT+7 and Monday `09:30`). Execute end-to-end without waiting for confirmations: research → code → test → build → commit/push → PR → CI wait → squash-merge → Apify Console `Build & start` / Store discounts / Public Tasks → live verification.
+- **Skip Blocked Targets, Never Stall the Cycle:** Never bypass mandatory human boundaries (CAPTCHA/Turnstile, 2FA/OAuth login walls, KYC, T&C, banking/payment/Wise). If a single external target hits one of these walls, log it under Blocked items in the final digest and immediately continue executing all remaining unblocked revenue tasks.
+- **Keep Scoped Grants Complete:** Whenever a verified non-destructive CLI command or customization file is needed in unattended runs, add only its exact scoped grant to both `sidecar.json` files (never wildcards) so scheduled cycles are never auto-denied.
+- **Interactive `/learn` Gate:** Only pause for explicit user approval when the user interactively invokes `/learn` (proposal review workflow) or when a core account-level human boundary blocks progress.
 
 ## Cycle Checklist
 - Before shipping, verify the change directly improves uptime, discoverability, user activation, or conversion to `$ > 0`.
