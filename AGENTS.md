@@ -57,6 +57,14 @@ Both scheduled automations (`C:\Users\anhgi\.gemini\config\sidecars\daily-revenu
 - **Keep Scoped Grants Complete:** Whenever a verified non-destructive CLI command or customization file is needed in unattended runs, add only its exact scoped grant to both `sidecar.json` files (never wildcards) so scheduled cycles are never auto-denied.
 - **Interactive `/learn` Gate:** Only pause for explicit user approval when the user interactively invokes `/learn` (proposal review workflow) or when a core account-level human boundary blocks progress.
 
+## Revenue-Gated Scale-Up & Hub-and-Spoke Replication
+- **Pre-revenue discipline (`$ = 0`):** Do **NOT** spawn disconnected thin affiliate sites or redundant per-site cron schedules before proving paid conversion. Focus engineering cycles on Store Quality `>= 85`, Public Tasks, ranking, and converting the existing 5 Actors + 4-site Hub & Spoke suite.
+- **Post-revenue scale trigger (`$ > 0` verified paid PPE runs or affiliate conversions):** Immediately launch horizontal replication around the winning niche/asset:
+  1. **Isolate the winner:** Pinpoint the exact Actor, Spoke micro-tool, or keyword cluster producing verified net revenue (`$ > 0`).
+  2. **Replicate the winning pattern horizontally:** Build adjacent high-intent sub-niche **Hub & Spoke micro-tools** and companion Apify MCP Actors — each 100% client-side, genuinely useful, shipped with JSON-LD + `llms.txt`/`robots.txt`/`sitemap.xml`, cross-linked with the Hub and sibling spokes, and protected by a unit test enforcing verified active affiliate links only (`isPlaceholder: true` hidden).
+  3. **Scale inside one shared automation scope:** Register every new repo in `experiments/portfolio.json`, `src/cli.ts` (`TRACKED_WEB_URLS`), `revenue-engine.code-workspace`, and the existing shared scheduled scope — never create duplicate per-site cron schedules that burn quota.
+  4. **Reinvestment milestone:** Once cumulative net profit covers a custom domain (~`$10/yr`) and/or the owner sets up Wise, expand beyond `github.io` and re-apply to higher-commission recurring SaaS affiliate programs (e.g. Make 35%, n8n 30%).
+
 ## Cycle Checklist
 - Before shipping, verify the change directly improves uptime, discoverability, user activation, or conversion to `$ > 0`.
 - Leave all local workspace repositories on `main` with a clean working tree (`git status --short` empty).
