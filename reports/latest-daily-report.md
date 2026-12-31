@@ -1,19 +1,19 @@
 # Daily Market & Revenue Report — 2026-12-31
 
 - **Snapshot Date**: `2026-12-31`
-- **Generated At**: `2026-12-31T02:01:38.697Z`
+- **Generated At**: `2026-12-31T09:01:50.197Z`
 - **Tracked Keywords**: llms, mcp, sitemap, tech stack, b2b leads, ai agent, contact scraper, company enrichment, shopify scraper, woocommerce, greenhouse jobs, broken link checker, ssl checker
 
 ## 1. Apify Store Gap & Keyword Velocity
 
 | Keyword | Gap Score | Gap Delta | Top Users | Velocity | Momentum | Boost |
 | :--- | ---: | ---: | ---: | ---: | :--- | ---: |
-| company enrichment | 73.2 | +8.8 | 759792 | 749250/day | ACCELERATING | 12.6 |
 | llms | 72.7 | +0 | 257674 | 2036/day | ACCELERATING | 6 |
 | ai agent | 72.7 | +0 | 257674 | 2036/day | ACCELERATING | 6 |
 | contact scraper | 73.1 | +0 | 97437 | 42/day | ACCELERATING | 1.68 |
 | b2b leads | 68.1 | +0 | 26397 | 17/day | ACCELERATING | 0.68 |
-| woocommerce | 66.6 | +0 | 17685 | 29/day | ACCELERATING | 1.16 |
+| woocommerce | 66.6 | +0 | 17705 | 49/day | ACCELERATING | 1.96 |
+| company enrichment | 64.5 | +0.1 | 10544 | 2/day | STABLE | 0.16 |
 | ssl checker | 63.1 | +0 | 7971 | 33/day | ACCELERATING | 1.32 |
 | broken link checker | 57.3 | +0.2 | 1944 | 118/day | ACCELERATING | 4.87 |
 | shopify scraper | 59.4 | +0 | 2837 | 1/day | STABLE | 0.04 |
@@ -57,12 +57,15 @@
 
 | ID | Action | Trials | Net/Hr | UCB1 | Share | Rationale |
 | :--- | :--- | ---: | ---: | ---: | ---: | :--- |
-| apify-b2b-contact-enricher | ITERATE | 0 | $26/hr | 44 | 17.89% | Unmeasured channel — run small validation batch using prior ($26/hr). |
-| apify-shopify-woo-scraper | ITERATE | 0 | $25/hr | 43 | 17.48% | Unmeasured channel — run small validation batch using prior ($25/hr). |
-| apify-ats-jobs-scraper | ITERATE | 0 | $24/hr | 42 | 17.07% | Unmeasured channel — run small validation batch using prior ($24/hr). |
-| apify-ssl-broken-link-auditor | ITERATE | 0 | $23/hr | 41 | 16.67% | Unmeasured channel — run small validation batch using prior ($23/hr). |
-| apify-mcp-site-intel | ITERATE | 0 | $22/hr | 40 | 16.26% | Unmeasured channel — run small validation batch using prior ($22/hr). |
-| ai-stack-calc-web | ITERATE | 0 | $18/hr | 36 | 14.63% | Unmeasured channel — run small validation batch using prior ($18/hr). |
+| apify-b2b-contact-enricher | ITERATE | 0 | $26/hr | 44 | 12.12% | Unmeasured channel — run small validation batch using prior ($26/hr). |
+| apify-shopify-woo-scraper | ITERATE | 0 | $25/hr | 43 | 11.85% | Unmeasured channel — run small validation batch using prior ($25/hr). |
+| apify-ats-jobs-scraper | ITERATE | 0 | $24/hr | 42 | 11.57% | Unmeasured channel — run small validation batch using prior ($24/hr). |
+| apify-ssl-broken-link-auditor | ITERATE | 0 | $23/hr | 41 | 11.29% | Unmeasured channel — run small validation batch using prior ($23/hr). |
+| apify-mcp-site-intel | ITERATE | 0 | $22/hr | 40 | 11.02% | Unmeasured channel — run small validation batch using prior ($22/hr). |
+| b2b-domain-dns-web | ITERATE | 0 | $22/hr | 40 | 11.02% | Unmeasured channel — run small validation batch using prior ($22/hr). |
+| shopify-ats-endpoint-web | ITERATE | 0 | $21/hr | 39 | 10.74% | Unmeasured channel — run small validation batch using prior ($21/hr). |
+| llms-robots-audit-web | ITERATE | 0 | $20/hr | 38 | 10.47% | Unmeasured channel — run small validation batch using prior ($20/hr). |
+| ai-stack-calc-web | ITERATE | 0 | $18/hr | 36 | 9.92% | Unmeasured channel — run small validation batch using prior ($18/hr). |
 | legacy-thin-blog-test | KILL | 8 | $-3.75/hr | 2.54 | 0% | Stop-loss triggered: 8 cycles completed with non-positive net profit ($-45). |
 
 ## 5. Live Assets & Product Telemetry
@@ -73,7 +76,7 @@
 | :--- | :--- | :--- | :--- | ---: | ---: | ---: | ---: | :--- | :--- |
 | maroon_jumpstart/apify-mcp-site-intel | YES | YES | PAY_PER_EVENT | 5 | 0 / 0 / 1 | 3 | 0 | - | - |
 | maroon_jumpstart/apify-b2b-contact-enricher | YES | YES | PAY_PER_EVENT | 4 | 0 / 0 / 1 | 2 | 0 | - | - |
-| maroon_jumpstart/apify-shopify-woo-scraper | YES | YES | PAY_PER_EVENT | 3 | 0 / 0 / 1 | 2 | 0 | - | - |
+| maroon_jumpstart/apify-shopify-woo-scraper | YES | YES | PAY_PER_EVENT | 4 | 0 / 0 / 1 | 2 | 0 | - | - |
 | maroon_jumpstart/apify-ats-jobs-scraper | YES | YES | PAY_PER_EVENT | 3 | 0 / 0 / 1 | 2 | 0 | - | - |
 | maroon_jumpstart/apify-ssl-broken-link-auditor | YES | YES | PAY_PER_EVENT | 3 | 0 / 0 / 1 | 3 | 0 | - | - |
 
@@ -81,10 +84,16 @@
 
 | URL | OK | Status | Latency (ms) | Error |
 | :--- | :--- | ---: | ---: | :--- |
-| https://giangj.github.io/ai-stack-calc-web/ | YES | 200 | 458 | - |
-| https://giangj.github.io/ai-stack-calc-web/llms.txt | YES | 200 | 573 | - |
-| https://giangj.github.io/ai-stack-calc-web/robots.txt | YES | 200 | 558 | - |
-| https://giangj.github.io/ai-stack-calc-web/sitemap.xml | YES | 200 | 543 | - |
+| https://giangj.github.io/ai-stack-calc-web/ | YES | 200 | 516 | - |
+| https://giangj.github.io/ai-stack-calc-web/llms.txt | YES | 200 | 522 | - |
+| https://giangj.github.io/ai-stack-calc-web/robots.txt | YES | 200 | 545 | - |
+| https://giangj.github.io/ai-stack-calc-web/sitemap.xml | YES | 200 | 490 | - |
+| https://giangj.github.io/llms-robots-audit-web/ | YES | 200 | 483 | - |
+| https://giangj.github.io/llms-robots-audit-web/llms.txt | YES | 200 | 495 | - |
+| https://giangj.github.io/shopify-ats-endpoint-web/ | YES | 200 | 560 | - |
+| https://giangj.github.io/shopify-ats-endpoint-web/llms.txt | YES | 200 | 710 | - |
+| https://giangj.github.io/b2b-domain-dns-web/ | YES | 200 | 543 | - |
+| https://giangj.github.io/b2b-domain-dns-web/llms.txt | YES | 200 | 543 | - |
 
 ## 6. Automated Algorithm Upgrade Proposals
 

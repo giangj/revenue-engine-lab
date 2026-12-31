@@ -1,6 +1,6 @@
 {
   "date": "2026-12-31",
-  "generatedAt": "2026-12-31T02:01:38.697Z",
+  "generatedAt": "2026-12-31T09:01:50.197Z",
   "keywords": [
     "llms",
     "mcp",
@@ -19,7 +19,7 @@
   "reports": [
     {
       "keyword": "llms",
-      "scannedAt": "2026-12-31T02:01:27.226Z",
+      "scannedAt": "2026-12-31T09:01:31.407Z",
       "totalActors": 100,
       "sampledActors": 100,
       "topActorUsers": 257674,
@@ -71,7 +71,7 @@
     },
     {
       "keyword": "mcp",
-      "scannedAt": "2026-12-31T02:01:28.581Z",
+      "scannedAt": "2026-12-31T09:01:35.060Z",
       "totalActors": 100,
       "sampledActors": 100,
       "topActorUsers": 800,
@@ -123,7 +123,7 @@
     },
     {
       "keyword": "sitemap",
-      "scannedAt": "2026-12-31T02:01:28.928Z",
+      "scannedAt": "2026-12-31T09:01:36.597Z",
       "totalActors": 100,
       "sampledActors": 100,
       "topActorUsers": 678,
@@ -175,7 +175,7 @@
     },
     {
       "keyword": "tech stack",
-      "scannedAt": "2026-12-31T02:01:29.560Z",
+      "scannedAt": "2026-12-31T09:01:37.939Z",
       "totalActors": 100,
       "sampledActors": 100,
       "topActorUsers": 1517,
@@ -227,7 +227,7 @@
     },
     {
       "keyword": "b2b leads",
-      "scannedAt": "2026-12-31T02:01:30.921Z",
+      "scannedAt": "2026-12-31T09:01:39.577Z",
       "totalActors": 100,
       "sampledActors": 100,
       "topActorUsers": 26397,
@@ -279,7 +279,7 @@
     },
     {
       "keyword": "ai agent",
-      "scannedAt": "2026-12-31T02:01:32.421Z",
+      "scannedAt": "2026-12-31T09:01:41.113Z",
       "totalActors": 100,
       "sampledActors": 100,
       "topActorUsers": 257674,
@@ -331,11 +331,11 @@
     },
     {
       "keyword": "contact scraper",
-      "scannedAt": "2026-12-31T02:01:33.025Z",
+      "scannedAt": "2026-12-31T09:01:42.620Z",
       "totalActors": 100,
       "sampledActors": 100,
       "topActorUsers": 97437,
-      "medianUsers": 95,
+      "medianUsers": 73,
       "ppeSharePct": 99,
       "opportunityGapScore": 73.1,
       "topActors": [
@@ -383,22 +383,14 @@
     },
     {
       "keyword": "company enrichment",
-      "scannedAt": "2026-12-31T02:01:33.620Z",
+      "scannedAt": "2026-12-31T09:01:44.500Z",
       "totalActors": 100,
       "sampledActors": 100,
-      "topActorUsers": 759792,
-      "medianUsers": 16,
-      "ppeSharePct": 99,
-      "opportunityGapScore": 73.2,
+      "topActorUsers": 10544,
+      "medianUsers": 25,
+      "ppeSharePct": 100,
+      "opportunityGapScore": 64.5,
       "topActors": [
-        {
-          "id": "B9o2Xps4FDUNlfGbe",
-          "username": "vhsgreed",
-          "name": "allabolag-fresh-details",
-          "title": "Allabolag.se Company Data Scraper",
-          "totalUsers": 410,
-          "pricingModel": "PAY_PER_EVENT"
-        },
         {
           "id": "JJV4kSX9kUgVTbMgD",
           "username": "b2bsearch",
@@ -416,26 +408,34 @@
           "pricingModel": "PAY_PER_EVENT"
         },
         {
-          "id": "u4XY17ykVgWgt2Wv2",
-          "username": "johnvc",
-          "name": "crunchbase-company-api",
-          "title": "Crunchbase Company API | Funding, Investors & Firmographics",
-          "totalUsers": 333,
+          "id": "B9o2Xps4FDUNlfGbe",
+          "username": "vhsgreed",
+          "name": "allabolag-fresh-details",
+          "title": "Allabolag.se Company Data Scraper",
+          "totalUsers": 410,
           "pricingModel": "PAY_PER_EVENT"
         },
         {
-          "id": "A2kXKBteDaITbXxSE",
-          "username": "memo23",
-          "name": "crunchbase-scraper",
-          "title": "Crunchbase Scraper — Companies, Funding Rounds & Investors",
-          "totalUsers": 896,
+          "id": "0Z9vwrCPWAUmDswuN",
+          "username": "meka.im",
+          "name": "linkedin-jobs-scraper",
+          "title": "LinkedIn Jobs Scraper — Full Job Details & Salaries",
+          "totalUsers": 268,
+          "pricingModel": "PAY_PER_EVENT"
+        },
+        {
+          "id": "qg6kR2S6iTtBNgrdK",
+          "username": "datalegion",
+          "name": "data-legion-enrichment",
+          "title": "Data Legion Person and Company Enrichment",
+          "totalUsers": 50,
           "pricingModel": "PAY_PER_EVENT"
         }
       ]
     },
     {
       "keyword": "shopify scraper",
-      "scannedAt": "2026-12-31T02:01:34.694Z",
+      "scannedAt": "2026-12-31T09:01:45.776Z",
       "totalActors": 100,
       "sampledActors": 100,
       "topActorUsers": 2837,
@@ -487,10 +487,10 @@
     },
     {
       "keyword": "woocommerce",
-      "scannedAt": "2026-12-31T02:01:35.472Z",
+      "scannedAt": "2026-12-31T09:01:46.903Z",
       "totalActors": 100,
       "sampledActors": 100,
-      "topActorUsers": 17685,
+      "topActorUsers": 17705,
       "medianUsers": 2,
       "ppeSharePct": 100,
       "opportunityGapScore": 66.6,
@@ -508,7 +508,7 @@
           "username": "apify",
           "name": "e-commerce-scraping-tool",
           "title": "E-commerce Scraping Tool",
-          "totalUsers": 17685,
+          "totalUsers": 17705,
           "pricingModel": "PAY_PER_EVENT"
         },
         {
@@ -539,7 +539,7 @@
     },
     {
       "keyword": "greenhouse jobs",
-      "scannedAt": "2026-12-31T02:01:35.804Z",
+      "scannedAt": "2026-12-31T09:01:47.535Z",
       "totalActors": 100,
       "sampledActors": 100,
       "topActorUsers": 1460,
@@ -591,7 +591,7 @@
     },
     {
       "keyword": "broken link checker",
-      "scannedAt": "2026-12-31T02:01:37.053Z",
+      "scannedAt": "2026-12-31T09:01:48.067Z",
       "totalActors": 100,
       "sampledActors": 100,
       "topActorUsers": 1944,
@@ -643,7 +643,7 @@
     },
     {
       "keyword": "ssl checker",
-      "scannedAt": "2026-12-31T02:01:38.112Z",
+      "scannedAt": "2026-12-31T09:01:49.481Z",
       "totalActors": 100,
       "sampledActors": 100,
       "topActorUsers": 7971,
