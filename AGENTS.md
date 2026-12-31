@@ -35,6 +35,11 @@ Both scheduled automations (`C:\Users\anhgi\.gemini\config\sidecars\daily-revenu
   - Preserve `builtin: "schedule"`, `restart_policy: "always"`, valid `CRON_TZ=Asia/Ho_Chi_Minh ...`, and `"--"` separator before the prompt.
   - Never add wildcard permission grants, never touch `config.json` / `ManageSidecar`, and never weaken ToS, CAPTCHA, KYC, 2FA, or anti-spam guardrails.
 
+## Market-Adaptive Evolution & Paid-Buyer Focus
+- **Paid-User Reality Gate:** Apify pays creators **only** from users on paid Apify plans (Starter/Scale/Business); Free-tier runs produce `$0`. Prioritize levers that attract paying technical buyers and agencies (Apify Store Quality `>= 85`, Store tier discounts, Public Tasks, curated MCP registries) over vanity clicks.
+- **Follow Market Velocity:** Read `data/snapshots/*.json` and `reports/latest-daily-report.md` each cycle to pivot engineering and distribution toward **accelerating niches** (highest gap delta and daily velocity).
+- **Concentrate on Winners & Apply Stop-Loss:** Once any Actor earns its first paid runs or recurring users, concentrate feature depth, sub-niche variants, and distribution onto that winner. If an asset stays at `$0` paid revenue after reaching Store Quality `>= 85`, Store discounts, a Public Task, and major MCP directory indexing, pivot the next build cycle to a higher-velocity niche or stronger paid-buyer channel—updating both `sidecar.json` schedules and this `AGENTS.md` in lockstep.
+
 ## Zero-Leakage Monetization Invariant
 - **NEVER** render `isPlaceholder: true` cards or `$0` unverified affiliate links on live production UI.
 - Every visible outbound CTA in production must point to a verified revenue-generating link (e.g. `?fpr=x69q1l` or a live paid Apify Actor) and be guarded by an automated unit test.
