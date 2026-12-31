@@ -65,6 +65,16 @@ Both scheduled automations (`C:\Users\anhgi\.gemini\config\sidecars\daily-revenu
   3. **Scale inside one shared automation scope:** Register every new repo in `experiments/portfolio.json`, `src/cli.ts` (`TRACKED_WEB_URLS`), `revenue-engine.code-workspace`, and the existing shared scheduled scope — never create duplicate per-site cron schedules that burn quota.
   4. **Reinvestment milestone:** Once cumulative net profit covers a custom domain (~`$10/yr`) and/or the owner sets up Wise, expand beyond `github.io` and re-apply to higher-commission recurring SaaS affiliate programs (e.g. Make 35%, n8n 30%).
 
+## Maximal SEO & AI Search (GEO) Baseline
+- Organic search (Google/Bing), AI answer engines (ChatGPT Search, Perplexity, Claude), GitHub discovery, and Apify Store search are the primary `$0`-ad-spend acquisition channels. **Every** web micro-tool and Apify Actor must ship at full SEO/GEO quality — never bare-minimum HTML.
+- **Mandatory web baseline (6/6 verified HTTP `200` per site):**
+  1. Unique `<title>`, `<meta name="description">`, `robots` (`index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1`), `canonical`, `favicon.svg`, and branded `1200x630` PNG `og-card.png` (`og:image` + width/height/alt + `twitter:image`).
+  2. Complete JSON-LD: `WebApplication` (with `url`, `image`, `browserRequirements`, `publisher`) + `BreadcrumbList` + `FAQPage`.
+  3. Rich semantic `<noscript>` summarizing H1, features, internal Hub & Spoke links, and verified affiliate CTAs (`?fpr=x69q1l`) so non-JS/AI crawlers index core keywords and links on first fetch.
+  4. Both `public/llms.txt` and `public/llms-full.txt` linked via `<link rel="alternate" type="text/plain">`, plus clean canonical `public/sitemap.xml` and AI-crawler-friendly `public/robots.txt`.
+  5. GitHub organic distribution: `>= 12` keyword-targeted repository topics per repo plus live + source backlinks in `github.com/giangj` profile `README.md`.
+- **Mandatory verification:** Confirm `og:image` and `BreadcrumbList` in live HTML plus HTTP `200` on `/`, `/og-card.png`, `/favicon.svg`, `/llms.txt`, `/llms-full.txt`, and `/sitemap.xml` on every site deploy.
+
 ## Cycle Checklist
 - Before shipping, verify the change directly improves uptime, discoverability, user activation, or conversion to `$ > 0`.
 - Leave all local workspace repositories on `main` with a clean working tree (`git status --short` empty).
