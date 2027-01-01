@@ -1,7 +1,7 @@
 # Daily Market & Revenue Report — 2027-01-01
 
 - **Snapshot Date**: `2027-01-01`
-- **Generated At**: `2027-01-01T02:01:10.334Z`
+- **Generated At**: `2027-01-01T09:01:08.580Z`
 - **Tracked Keywords**: llms, mcp, sitemap, tech stack, b2b leads, ai agent, contact scraper, company enrichment, shopify scraper, woocommerce, greenhouse jobs, broken link checker, ssl checker
 
 ## 1. Apify Store Gap & Keyword Velocity
@@ -9,7 +9,7 @@
 | Keyword | Gap Score | Gap Delta | Top Users | Velocity | Momentum | Boost |
 | :--- | ---: | ---: | ---: | ---: | :--- | ---: |
 | llms | 72.7 | +0 | 259485 | 1811/day | ACCELERATING | 6 |
-| ai agent | 72.7 | +0 | 259485 | 1811/day | ACCELERATING | 6 |
+| ai agent | 72.4 | -0.3 | 259485 | 1811/day | ACCELERATING | 5.78 |
 | contact scraper | 73.1 | +0 | 97486 | 49/day | ACCELERATING | 1.96 |
 | b2b leads | 68 | -0.1 | 26408 | 11/day | ACCELERATING | 0.5 |
 | woocommerce | 66.6 | +0 | 17705 | 0/day | STABLE | 0 |
@@ -84,16 +84,16 @@
 
 | URL | OK | Status | Latency (ms) | Error |
 | :--- | :--- | ---: | ---: | :--- |
-| https://giangj.github.io/ai-stack-calc-web/ | YES | 200 | 972 | - |
-| https://giangj.github.io/ai-stack-calc-web/llms.txt | YES | 200 | 1130 | - |
-| https://giangj.github.io/ai-stack-calc-web/robots.txt | YES | 200 | 1132 | - |
-| https://giangj.github.io/ai-stack-calc-web/sitemap.xml | YES | 200 | 1129 | - |
-| https://giangj.github.io/llms-robots-audit-web/ | YES | 200 | 1133 | - |
-| https://giangj.github.io/llms-robots-audit-web/llms.txt | YES | 200 | 1127 | - |
-| https://giangj.github.io/shopify-ats-endpoint-web/ | YES | 200 | 1812 | - |
-| https://giangj.github.io/shopify-ats-endpoint-web/llms.txt | YES | 200 | 1129 | - |
-| https://giangj.github.io/b2b-domain-dns-web/ | YES | 200 | 1152 | - |
-| https://giangj.github.io/b2b-domain-dns-web/llms.txt | YES | 200 | 1154 | - |
+| https://giangj.github.io/ai-stack-calc-web/ | YES | 200 | 1342 | - |
+| https://giangj.github.io/ai-stack-calc-web/llms.txt | YES | 200 | 628 | - |
+| https://giangj.github.io/ai-stack-calc-web/robots.txt | YES | 200 | 625 | - |
+| https://giangj.github.io/ai-stack-calc-web/sitemap.xml | YES | 200 | 616 | - |
+| https://giangj.github.io/llms-robots-audit-web/ | YES | 200 | 620 | - |
+| https://giangj.github.io/llms-robots-audit-web/llms.txt | YES | 200 | 618 | - |
+| https://giangj.github.io/shopify-ats-endpoint-web/ | YES | 200 | 618 | - |
+| https://giangj.github.io/shopify-ats-endpoint-web/llms.txt | YES | 200 | 621 | - |
+| https://giangj.github.io/b2b-domain-dns-web/ | YES | 200 | 620 | - |
+| https://giangj.github.io/b2b-domain-dns-web/llms.txt | YES | 200 | 623 | - |
 
 ## 6. Automated Algorithm Upgrade Proposals
 
