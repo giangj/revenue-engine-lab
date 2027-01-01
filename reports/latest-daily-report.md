@@ -1,7 +1,7 @@
 # Daily Market & Revenue Report — 2027-01-01
 
 - **Snapshot Date**: `2027-01-01`
-- **Generated At**: `2027-01-01T09:01:08.580Z`
+- **Generated At**: `2027-01-01T09:30:25.129Z`
 - **Tracked Keywords**: llms, mcp, sitemap, tech stack, b2b leads, ai agent, contact scraper, company enrichment, shopify scraper, woocommerce, greenhouse jobs, broken link checker, ssl checker
 
 ## 1. Apify Store Gap & Keyword Velocity
@@ -74,26 +74,26 @@
 
 | Actor | OK | Public | Pricing | Builds | Users (7d / 30d / Total) | Runs | Rating | Notice | Error |
 | :--- | :--- | :--- | :--- | ---: | ---: | ---: | ---: | :--- | :--- |
-| maroon_jumpstart/apify-mcp-site-intel | YES | YES | PAY_PER_EVENT | 5 | 0 / 0 / 1 | 3 | 0 | - | - |
-| maroon_jumpstart/apify-b2b-contact-enricher | YES | YES | PAY_PER_EVENT | 4 | 0 / 0 / 1 | 2 | 0 | - | - |
-| maroon_jumpstart/apify-shopify-woo-scraper | YES | YES | PAY_PER_EVENT | 4 | 0 / 0 / 1 | 2 | 0 | - | - |
-| maroon_jumpstart/apify-ats-jobs-scraper | YES | YES | PAY_PER_EVENT | 4 | 0 / 0 / 1 | 3 | 0 | - | - |
-| maroon_jumpstart/apify-ssl-broken-link-auditor | YES | YES | PAY_PER_EVENT | 4 | 0 / 0 / 1 | 4 | 0 | - | - |
+| maroon_jumpstart/apify-mcp-site-intel | YES | YES | PAY_PER_EVENT | 6 | 0 / 0 / 1 | 4 | 0 | - | - |
+| maroon_jumpstart/apify-b2b-contact-enricher | YES | YES | PAY_PER_EVENT | 5 | 0 / 0 / 1 | 3 | 0 | - | - |
+| maroon_jumpstart/apify-shopify-woo-scraper | YES | YES | PAY_PER_EVENT | 5 | 0 / 0 / 1 | 3 | 0 | - | - |
+| maroon_jumpstart/apify-ats-jobs-scraper | YES | YES | PAY_PER_EVENT | 4 | 0 / 0 / 1 | 4 | 0 | - | - |
+| maroon_jumpstart/apify-ssl-broken-link-auditor | YES | YES | PAY_PER_EVENT | 5 | 0 / 0 / 1 | 6 | 0 | - | - |
 
 ### Web Products
 
 | URL | OK | Status | Latency (ms) | Error |
 | :--- | :--- | ---: | ---: | :--- |
-| https://giangj.github.io/ai-stack-calc-web/ | YES | 200 | 1342 | - |
-| https://giangj.github.io/ai-stack-calc-web/llms.txt | YES | 200 | 628 | - |
-| https://giangj.github.io/ai-stack-calc-web/robots.txt | YES | 200 | 625 | - |
-| https://giangj.github.io/ai-stack-calc-web/sitemap.xml | YES | 200 | 616 | - |
-| https://giangj.github.io/llms-robots-audit-web/ | YES | 200 | 620 | - |
-| https://giangj.github.io/llms-robots-audit-web/llms.txt | YES | 200 | 618 | - |
-| https://giangj.github.io/shopify-ats-endpoint-web/ | YES | 200 | 618 | - |
-| https://giangj.github.io/shopify-ats-endpoint-web/llms.txt | YES | 200 | 621 | - |
-| https://giangj.github.io/b2b-domain-dns-web/ | YES | 200 | 620 | - |
-| https://giangj.github.io/b2b-domain-dns-web/llms.txt | YES | 200 | 623 | - |
+| https://giangj.github.io/ai-stack-calc-web/ | YES | 200 | 257 | - |
+| https://giangj.github.io/ai-stack-calc-web/llms.txt | YES | 200 | 218 | - |
+| https://giangj.github.io/ai-stack-calc-web/robots.txt | YES | 200 | 230 | - |
+| https://giangj.github.io/ai-stack-calc-web/sitemap.xml | YES | 200 | 221 | - |
+| https://giangj.github.io/llms-robots-audit-web/ | YES | 200 | 193 | - |
+| https://giangj.github.io/llms-robots-audit-web/llms.txt | YES | 200 | 180 | - |
+| https://giangj.github.io/shopify-ats-endpoint-web/ | YES | 200 | 194 | - |
+| https://giangj.github.io/shopify-ats-endpoint-web/llms.txt | YES | 200 | 240 | - |
+| https://giangj.github.io/b2b-domain-dns-web/ | YES | 200 | 215 | - |
+| https://giangj.github.io/b2b-domain-dns-web/llms.txt | YES | 200 | 241 | - |
 
 ## 6. Automated Algorithm Upgrade Proposals
 
